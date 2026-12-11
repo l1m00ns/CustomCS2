@@ -1,0 +1,96 @@
+// Misc pack ported by Kuristaja (kuristaja08@gmail.com)
+
+// -- Nanosuit
+
+materials/kuristaja/player/nanosuit/glow_vmat_g_tnormal_2984f4a9.vtex_c
+materials/kuristaja/player/nanosuit/glow_vmat_g_tselfillummask_ff155607.vtex_c
+materials/kuristaja/player/nanosuit/nanosuit1.vmat_c
+materials/kuristaja/player/nanosuit/nanosuit1_ao_tga_163f7d6c.vtex_c
+materials/kuristaja/player/nanosuit/nanosuit1_metal_psd_dbe2d186.vtex_c
+materials/kuristaja/player/nanosuit/nanosuit1_normal_tga_32509d6f.vtex_c
+materials/kuristaja/player/nanosuit/nanosuit1_psd_23e7bf9d.vtex_c
+materials/kuristaja/player/nanosuit/nanosuit2.vmat_c
+materials/kuristaja/player/nanosuit/nanosuit2_ao_tga_79da1855.vtex_c
+materials/kuristaja/player/nanosuit/nanosuit2_metal_psd_2e429420.vtex_c
+materials/kuristaja/player/nanosuit/nanosuit2_normal_tga_76689306.vtex_c
+materials/kuristaja/player/nanosuit/nanosuit2_psd_5873c2be.vtex_c
+materials/kuristaja/player/nanosuit/visor.vmat_c
+materials/kuristaja/player/nanosuit/visor_tga_8efbb648.vtex_c
+materials/kuristaja/player/nanosuit/visor_tga_f0f52d1c.vtex_c
+materials/kuristaja/player/nanosuit/visor_vmat_g_tambientocclusion_d7cf47fe.vtex_c
+materials/kuristaja/player/nanosuit/visor_vmat_g_tnormal_ab72ac96.vtex_c
+materials/kuristaja/player/nanosuit/glow.vmat_c
+materials/kuristaja/player/nanosuit/glow_vmat_g_tambientocclusion_9782fd5c.vtex_c
+materials/kuristaja/player/nanosuit/glow_vmat_g_tcolor_7ab53e0a.vtex_c
+
+// Player model
+models/kuristaja/player/nanosuit/nanosuit.vmdl_c
+
+// Arms model
+models/kuristaja/player/nanosuit/arms/nanosuit_arms.vmdl_c
+
+
+// -- Banana Joe
+
+materials/kuristaja/player/banana_joe/banana.vmat_c
+materials/kuristaja/player/banana_joe/banana_psd_f0ebd466.vtex_c
+materials/kuristaja/player/banana_joe/banana_vmat_g_tambientocclusion_9782fd5c.vtex_c
+materials/kuristaja/player/banana_joe/banana_vmat_g_tmetalness_4996554a.vtex_c
+materials/kuristaja/player/banana_joe/banana.vmat_c
+materials/kuristaja/player/banana_joe/banana_normal_psd_5322b08f.vtex_c
+
+// Player model
+models/kuristaja/player/banana_joe/banana_joe.vmdl_c
+
+// Arms model
+models/kuristaja/player/banana_joe/arms/banana_arms.vmdl_c
+
+
+// -- Trump
+
+materials/kuristaja/player/trump/trump_normal_tga_9dff596b.vtex_c
+materials/kuristaja/player/trump/trump_psd_59cd237b.vtex_c
+materials/kuristaja/player/trump/trump_vmat_g_tmetalness_4996554a.vtex_c
+materials/kuristaja/player/trump/trump.vmat_c
+materials/kuristaja/player/trump/trump_ao_tga_244f0fe4.vtex_c
+
+// Player model
+models/kuristaja/player/trump/trump.vmdl_c
+
+// Arms model
+models/kuristaja/player/trump/arms/trump_arms.vmdl_c
+
+
+// -- Duke Nukem
+
+materials/kuristaja/player/duke_nukem/duke_ao_tga_ae643a57.vtex_c
+materials/kuristaja/player/duke_nukem/duke_metal_tga_433c8dcc.vtex_c
+materials/kuristaja/player/duke_nukem/duke_normal_tga_b54899ce.vtex_c
+materials/kuristaja/player/duke_nukem/duke_psd_6b50d184.vtex_c
+materials/kuristaja/player/duke_nukem/duke.vmat_c
+
+// Player model
+models/kuristaja/player/duke_nukem/duke.vmdl_c
+
+// Arms model
+models/kuristaja/player/duke_nukem/arms/duke_arms.vmdl_c
+
+
+// -- Batman
+
+materials/kuristaja/player/batman/batman_eyelid_vmat_g_tmetalness_1081f06e.vtex_c
+materials/kuristaja/player/batman/batman_metal_psd_4322f1d7.vtex_c
+materials/kuristaja/player/batman/batman_normal_tga_e74b8564.vtex_c
+materials/kuristaja/player/batman/batman_psd_cabe9484.vtex_c
+materials/kuristaja/player/batman/batman.vmat_c
+materials/kuristaja/player/batman/batman_ao_psd_7fb72e9f.vtex_c
+materials/kuristaja/player/batman/batman_eyelid.vmat_c
+materials/kuristaja/player/batman/batman_eyelid_normal_tga_4b0b5cbe.vtex_c
+materials/kuristaja/player/batman/batman_eyelid_tga_68532b97.vtex_c
+materials/kuristaja/player/batman/batman_eyelid_vmat_g_tambientocclusion_9782fd5c.vtex_c
+
+// Player model
+models/kuristaja/player/batman/batman.vmdl_c
+
+// Arms model
+models/kuristaja/player/batman/arms/batman_arms.vmdl_c
