@@ -1,1 +1,207 @@
-[]
+[
+  {
+    "ref": "models/nozb1/lego_player_model/materials/main_body/body.vmat",
+    "source": "custom_models/466019_Lego-Player-Model/game/materials/main_body/body.vmat_c",
+    "mod_id": 466019
+  },
+  {
+    "ref": "models/nozb1/lego_player_model/materials/officeman/body.vmat",
+    "source": "custom_models/466019_Lego-Player-Model/game/materials/officeman/body.vmat_c",
+    "mod_id": 466019
+  },
+  {
+    "ref": "models/nozb1/lego_player_model/materials/santa/body.vmat",
+    "source": "custom_models/466019_Lego-Player-Model/game/materials/santa/body.vmat_c",
+    "mod_id": 466019
+  },
+  {
+    "ref": "models/nozb1/lego_player_model/materials/zombie/body.vmat",
+    "source": "custom_models/466019_Lego-Player-Model/game/materials/zombie/body.vmat_c",
+    "mod_id": 466019
+  },
+  {
+    "ref": "models/nozb1/skeleton_player_model/materials/skeleton_body.vmat",
+    "source": "custom_models/466908_Skeleton-Player-Model/game/materials/skeleton_body.vmat_c",
+    "mod_id": 466908
+  },
+  {
+    "ref": "models/nozb1/shark_player_model/materials/leftshark_colourable.vmat",
+    "source": "custom_models/467458_Shark-Player-Model/game/materials/leftshark_colourable.vmat_c",
+    "mod_id": 467458
+  },
+  {
+    "ref": "models/nozb1/miamoto_fr_player_model/materials/body.vmat",
+    "source": "custom_models/468504_Miamoto-Player-Model/game/materials/body.vmat_c",
+    "mod_id": 468504
+  },
+  {
+    "ref": "models/nozb1/miamoto_fr_player_model/materials/face.vmat",
+    "source": "custom_models/468504_Miamoto-Player-Model/game/materials/face.vmat_c",
+    "mod_id": 468504
+  },
+  {
+    "ref": "models/nozb1/miamoto_fr_player_model/materials/hat.vmat",
+    "source": "custom_models/468504_Miamoto-Player-Model/game/materials/hat.vmat_c",
+    "mod_id": 468504
+  },
+  {
+    "ref": "models/nozb1/bananas_nozb_model/materials/banana_mat.vmat",
+    "source": "custom_models/474395_Banan-Rola-Player-Model/game/materials/banana_mat.vmat_c",
+    "mod_id": 474395
+  },
+  {
+    "ref": "models/nozb1/bananas_nozb_model/materials/eye_mat.vmat",
+    "source": "custom_models/474395_Banan-Rola-Player-Model/game/materials/eye_mat.vmat_c",
+    "mod_id": 474395
+  },
+  {
+    "ref": "models/nozb1/icecream_player_model/materials/icecream_mat.vmat",
+    "source": "custom_models/475043_IceCream-Player-Model/game/materials/icecream_mat.vmat_c",
+    "mod_id": 475043
+  },
+  {
+    "ref": "models/player/kuristaja/billy/jigsaw.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/billy/jigsaw.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/billy/jigsaw.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/billy/jigsaw.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/billy/jigsaw_eyes.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/billy/jigsaw_eyes.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/billy/jigsaw_hair.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/billy/jigsaw_hair.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/billy/jigsaw_shoes_red.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/billy/jigsaw_shoes_red.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "models/player/kuristaja/krueger/claw_metal.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/krueger/claw_metal.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/krueger/claw_metal.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/krueger/claw_metal.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/krueger/eyes.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/krueger/eyes.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/krueger/hat.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/krueger/hat.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/krueger/metal.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/krueger/metal.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/krueger/mouth.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/krueger/mouth.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/krueger/pants.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/krueger/pants.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/krueger/shoes.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/krueger/shoes.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/krueger/skin.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/krueger/skin.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/krueger/sweater_red.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/krueger/sweater_red.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/krueger/sweater_arms.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/krueger/sweater_arms.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/leatherface/leatherface_chainsaw.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/leatherface/leatherface_chainsaw.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/leatherface/leatherface_clothes.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/leatherface/leatherface_clothes.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/leatherface/leatherface_eyes_mouth.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/leatherface/leatherface_eyes_mouth.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/leatherface/leatherface_hair.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/leatherface/leatherface_hair.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/leatherface/leatherface_mallet.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/leatherface/leatherface_mallet.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/leatherface/leatherface_mask_apron.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/leatherface/leatherface_mask_apron.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/leatherface/leatherface_skin.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/leatherface/leatherface_skin.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "models/player/kuristaja/myers/shape_body_bc.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/myers/shape_body_bc.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/myers/shape_body_bc.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/myers/shape_body_bc.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/myers/shape_hair_bc.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/myers/shape_hair_bc.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/myers/shape_hands.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/myers/shape_hands.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/myers/shape_head_bc.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/myers/shape_head_bc.vmat_c",
+    "mod_id": 513904
+  },
+  {
+    "ref": "materials/models/player/kuristaja/myers/shape_skin_bc.vmat",
+    "source": "custom_models/513904_Horror-Pack-CS2/game/horrorpack/models/player/kuristaja/myers/shape_skin_bc.vmat_c",
+    "mod_id": 513904
+  }
+]

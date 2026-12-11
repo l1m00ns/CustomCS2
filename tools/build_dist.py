@@ -85,6 +85,13 @@ def main() -> int:
     CSGO.mkdir(parents=True, exist_ok=True)
     COL.mkdir(parents=True, exist_ok=True)
 
+    previous_collisions: list[dict] = []
+    if (DIST / "collisions.json").exists():
+        try:
+            previous_collisions = json.loads((DIST / "collisions.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            previous_collisions = []
+
     counts: Counter[str] = Counter()
     mods = sorted(DEST.glob("*/mod.json"), key=lambda p: int(p.parent.name.split("_")[0]))
     for mod_json in mods:
@@ -107,6 +114,7 @@ def main() -> int:
     for mod_json in mods:
         mod = json.loads(mod_json.read_text(encoding="utf-8"))
         mod_games[int(mod["id"])] = (ROOT / mod["folder"]) / "game"
+    seen_alias_refs: set[str] = set()
     for entry in entries:
         if entry["type"] in ("conflict", "duplicate"):
             continue
@@ -115,7 +123,8 @@ def main() -> int:
             continue
         for ref in entry.get("materials", []):
             alias_rel = ref + "_c"
-            if (CSGO / alias_rel).exists():
+            # If the mod ships the referenced path itself, it is not an alias.
+            if (game / alias_rel).exists():
                 continue
             parts = Path(ref).parts
             candidate = None
@@ -127,8 +136,16 @@ def main() -> int:
                     break
             if candidate is None:
                 candidate = next(game.rglob(Path(ref).with_suffix(".vmat_c").name), None)
-            if candidate is not None:
-                link_or_copy(candidate, CSGO / alias_rel, alias_rel, entry["mod_id"])
+            if candidate is None:
+                continue
+            destination = CSGO / alias_rel
+            if destination.exists():
+                if sha256(destination) != sha256(candidate):
+                    continue
+            else:
+                link_or_copy(candidate, destination, alias_rel, entry["mod_id"])
+            if alias_rel not in seen_alias_refs:
+                seen_alias_refs.add(alias_rel)
                 MATERIAL_ALIASES.append(
                     {
                         "ref": ref,
@@ -137,8 +154,9 @@ def main() -> int:
                     }
                 )
 
-    # Compatibility mirrors for models outside characters/models.
-    mirrors = 0
+    # Compatibility mirrors for models outside characters/models. Count the
+    # mirrors present in the tree, not only the ones created by this run; the
+    # merger must stay idempotent when dist/all already exists.
     missing = 0
     for entry in entries:
         if entry["type"] not in ("body", "arms"):
@@ -153,7 +171,14 @@ def main() -> int:
         if dst.exists() and sha256(dst) == sha256(src):
             continue
         link_or_copy(src, dst, entry["compat_rel"], entry["mod_id"])
-        mirrors += 1
+    mirrors = sum(
+        1
+        for entry in entries
+        if entry["type"] in ("body", "arms")
+        and entry["outlier"]
+        and entry.get("compat_rel")
+        and (CSGO / entry["compat_rel"]).exists()
+    )
 
     # Model index consumed by the internal and by LLM agents.
     model_index = []
@@ -226,6 +251,15 @@ def main() -> int:
         "",
     ]
     (DIST / "README.md").write_text("\n".join(readme) + "\n", encoding="utf-8")
+
+    # Preserve collisions found on a previous run: an idempotent merge does not
+    # recreate them, but they are still part of the shipped tree.
+    seen_collisions = {(item["rel"], item["mod_id"]) for item in COLLISIONS}
+    for item in previous_collisions:
+        key = (item.get("rel"), item.get("mod_id"))
+        if key not in seen_collisions:
+            COLLISIONS.append(item)
+            seen_collisions.add(key)
 
     collision_md = [
         "# Collisions in the merged tree",

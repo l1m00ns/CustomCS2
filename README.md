@@ -9,7 +9,7 @@
 ![Validation](https://img.shields.io/badge/missing_models-0-success)
 ![Skeleton](https://img.shields.io/badge/canonical_bones-74-purple)
 
-> **Pack complet :** [release `v1.0.0`](https://github.com/l1m00ns/CustomCS2/releases/latest) · **Guide d’intégration :** [`HowToUse.md`](HowToUse.md) · **Index internal :** [`dist/all/MODEL_INDEX.json`](dist/all/MODEL_INDEX.json) · **Catalogue :** [`custom_models/CATALOG.md`](custom_models/CATALOG.md)
+> **Pack complet :** [release `v1.0.0`](https://github.com/l1m00ns/CustomCS2/releases/latest) · **Guide d’intégration :** [`HowToUse.md`](HowToUse.md) · **Index internal :** [`dist/all/MODEL_INDEX.json`](dist/all/MODEL_INDEX.json) · **Catalogue exhaustif :** [`catalog.json`](catalog.json) · **Catalogue lisible :** [`custom_models/CATALOG.md`](custom_models/CATALOG.md)
 
 ---
 
@@ -23,7 +23,7 @@ Le pack binaire complet est dans la **release GitHub** :
 - Contenu : `dist/all/csgo/` (arbre drop-in), `HowToUse.md`, `MODEL_INDEX.json`, les rapports et les arbres de secours des deux mods en collision.
 - SHA-256 : `a5adda7218f275951f9de6c894bb0fc4a4f435014218db7e1dfc7e636107c090`
 
-Le dépôt Git ne contient pas les 1,5 Go de binaires : GitHub limite chaque fichier Git à 100 Mo et déconseille les dépôts de plusieurs Go. Le code, les index, les rapports, les rigs et le catalogue restent versionnés ici ; le pack lourd est un asset de release.
+Le dépôt Git contient aussi l’arbre compilé complet dans `dist/all/csgo/` (1,5 Go) pour que tous les modèles soient directement présents dans le repository. La release reste l’archive unique recommandée pour installer le pack sans cloner 1,5 Go d’historique. Compte un clone initial lourd.
 
 ### Installation rapide
 
@@ -83,6 +83,7 @@ robocopy "CustomCS2\dist\all\csgo" "C:\Program Files (x86)\Steam\steamapps\commo
 ```text
 .
 ├── README.md
+├── catalog.json                        # catalogue exhaustif : 137 mods, 362 sources, 351 indexés, 376 fichiers de release
 ├── HowToUse.md                         # guide complet : installation, internal, rig, dépannage
 ├── Method/
 │   └── customodelchanger.cpp           # internal existant : scan, precache, SetModel
@@ -92,6 +93,7 @@ robocopy "CustomCS2\dist\all\csgo" "C:\Program Files (x86)\Steam\steamapps\commo
 │   └── catalog.tsv
 ├── dist/
 │   ├── all/
+│   │   ├── csgo/                       # arbre compilé drop-in (1,5 Go, versionné)
 │   │   ├── MODEL_INDEX.json            # source de vérité pour l’internal
 │   │   ├── VALIDATION.md
 │   │   ├── COLLISIONS.md
@@ -110,6 +112,7 @@ robocopy "CustomCS2\dist\all\csgo" "C:\Program Files (x86)\Steam\steamapps\commo
 │       └── viewmodel.vnmskel
 └── tools/
     ├── gb_download.py                  # catalogue + téléchargement + extraction
+    ├── build_catalog.py                # génère catalog.json racine
     ├── rig_profile.py                  # classification et rig index
     ├── build_dist.py                   # fusion, miroirs, alias matériaux
     ├── validate_pack.py                # validation finale
@@ -117,7 +120,7 @@ robocopy "CustomCS2\dist\all\csgo" "C:\Program Files (x86)\Steam\steamapps\commo
     └── blender_cs2_rig.py              # armature canonique pour source non riggée
 ```
 
-Les dossiers `characters/`, `materials/`, `skins/`, `effects/`, `extras/` et `custom_models/<mod_id>/` de la machine locale sont des sources de travail : ils ne sont pas poussés dans Git. `gb_download.py` permet de les reconstruire. Les binaires tiers `tools/source2viewer/` et `tools/7zip/` sont également exclus.
+Les dossiers `characters/`, `materials/`, `skins/`, `effects/`, `extras/` et `custom_models/<mod_id>/` de la machine locale sont des sources de travail : ils ne sont pas poussés dans Git. `gb_download.py` permet de les reconstruire. Les binaires tiers `tools/source2viewer/` et `tools/7zip/` sont également exclus. Les 1,5 Go de `dist/all/csgo/`, eux, sont bien versionnés.
 
 ---
 

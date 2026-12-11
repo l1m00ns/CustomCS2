@@ -22,8 +22,7 @@ AGENTS2.md
 /extras/
 custom_models/*/
 
-# The large drop-in pack is a GitHub release asset, not Git history
-dist/all/csgo/
+# Release archives are generated; the compiled tree itself is tracked.
 dist/*.7z
 dist/*.zip
 
