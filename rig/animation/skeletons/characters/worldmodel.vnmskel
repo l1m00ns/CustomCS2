@@ -1,0 +1,442 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	_class = "CNmSkeletonDocument"
+	m_nVersion = 0
+	m_sourceFilename = "phase2/characters/models/shared/animbiped/dmx/mesh/w_animbiped_vskel.dmx"
+	m_rootBoneName = "root_motion"
+	m_flGlobalScale = 1.0
+	m_bIsAttachableProp = false
+	m_secondarySkeletons = 
+	[
+		{
+			m_attachToBoneID = ""
+			m_skeleton = resource:"animation/skeletons/weapons/elite.vnmskel"
+		},
+	]
+	m_highLODBones = 
+	[
+		"finger_middle_meta_L",
+		"finger_middle_0_L",
+		"finger_middle_1_L",
+		"finger_middle_2_L",
+		"finger_pinky_meta_L",
+		"finger_pinky_0_L",
+		"finger_pinky_1_L",
+		"finger_pinky_2_L",
+		"finger_index_meta_L",
+		"finger_index_0_L",
+		"finger_index_1_L",
+		"finger_index_2_L",
+		"finger_thumb_0_L",
+		"finger_thumb_1_L",
+		"finger_thumb_2_L",
+		"finger_ring_meta_L",
+		"finger_ring_0_L",
+		"finger_ring_1_L",
+		"finger_ring_2_L",
+		"attachHand_L",
+		"finger_middle_meta_R",
+		"finger_middle_0_R",
+		"finger_middle_1_R",
+		"finger_middle_2_R",
+		"finger_pinky_meta_R",
+		"finger_pinky_0_R",
+		"finger_pinky_1_R",
+		"finger_pinky_2_R",
+		"finger_index_meta_R",
+		"finger_index_0_R",
+		"finger_index_1_R",
+		"finger_index_2_R",
+		"finger_thumb_0_R",
+		"finger_thumb_1_R",
+		"finger_thumb_2_R",
+		"finger_ring_meta_R",
+		"finger_ring_0_R",
+		"finger_ring_1_R",
+		"finger_ring_2_R",
+		"attachHand_R",
+		"ball_L",
+		"attachFoot_L",
+		"ball_R",
+		"attachFoot_R",
+		"wpnAimIntent",
+		"attachWorld",
+		"camera",
+	]
+	m_boneMaskSetDefinitions = 
+	[
+		{
+			m_ID = "UpperBody"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"wpnHand_L",
+					"wpnHand_R",
+					"wpnTip",
+					"wpnEnd",
+					"wpnPivot",
+					"wpn",
+					"spine_0",
+				]
+				m_weights = 
+				[
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0,
+				]
+			}
+			m_secondaryWeightLists = [  ]
+		},
+		{
+			m_ID = "Flashed"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"arm_upper_L",
+					"clavicle_L",
+					"spine_2",
+					"spine_3",
+					"neck_0",
+					"head_0",
+					"spine_0",
+					"spine_1",
+					"clavicle_R",
+				]
+				m_weights = 
+				[
+					1.0, 1.0, 0.7, 0.9,
+					1.0, 1.0, 0.1, 0.25,
+					0.2,
+				]
+			}
+			m_secondaryWeightLists = [  ]
+		},
+		{
+			m_ID = "Flinch"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"pelvis",
+					"spine_0",
+					"spine_1",
+					"spine_2",
+					"spine_3",
+					"neck_0",
+					"head_0",
+					"clavicle_L",
+					"arm_upper_L",
+					"arm_lower_L",
+					"hand_L",
+					"finger_middle_meta_L",
+					"finger_middle_0_L",
+					"finger_middle_1_L",
+					"finger_middle_2_L",
+					"finger_pinky_meta_L",
+					"finger_pinky_0_L",
+					"finger_pinky_1_L",
+					"finger_pinky_2_L",
+					"finger_index_meta_L",
+					"finger_index_0_L",
+					"finger_index_1_L",
+					"finger_index_2_L",
+					"finger_thumb_0_L",
+					"finger_thumb_1_L",
+					"finger_thumb_2_L",
+					"finger_ring_meta_L",
+					"finger_ring_0_L",
+					"finger_ring_1_L",
+					"finger_ring_2_L",
+					"attachHand_L",
+					"clavicle_R",
+					"arm_upper_R",
+					"arm_lower_R",
+					"hand_R",
+					"finger_middle_meta_R",
+					"finger_middle_0_R",
+					"finger_middle_1_R",
+					"finger_middle_2_R",
+					"finger_pinky_meta_R",
+					"finger_pinky_0_R",
+					"finger_pinky_1_R",
+					"finger_pinky_2_R",
+					"finger_index_meta_R",
+					"finger_index_0_R",
+					"finger_index_1_R",
+					"finger_index_2_R",
+					"finger_thumb_0_R",
+					"finger_thumb_1_R",
+					"finger_thumb_2_R",
+					"finger_ring_meta_R",
+					"finger_ring_0_R",
+					"finger_ring_1_R",
+					"finger_ring_2_R",
+					"attachHand_R",
+					"leg_upper_L",
+					"leg_lower_L",
+					"ankle_L",
+					"ball_L",
+					"attachFoot_L",
+					"leg_upper_R",
+					"leg_lower_R",
+					"ankle_R",
+					"ball_R",
+					"attachFoot_R",
+					"wpn",
+					"wpnHand_L",
+					"wpnHand_R",
+					"wpnTip",
+					"wpnEnd",
+					"wpnAimIntent",
+					"attachWorld",
+				]
+				m_weights = 
+				[
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 1.0, 1.0,
+				]
+			}
+			m_secondaryWeightLists = [  ]
+		},
+		{
+			m_ID = "Breathing"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"wpnPivot",
+					"wpnAimIntent",
+					"attachWorld",
+					"leg_upper_R",
+					"leg_upper_L",
+					"spine_0",
+				]
+				m_weights = 
+				[
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 1.0,
+				]
+			}
+			m_secondaryWeightLists = [  ]
+		},
+		{
+			m_ID = "Elite_Right"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"wpn",
+					"wpnHand_L",
+					"wpnHand_R",
+					"wpnTip",
+					"wpnEnd",
+					"finger_middle_2_R",
+					"finger_middle_1_R",
+					"finger_middle_0_R",
+					"finger_pinky_2_R",
+					"finger_pinky_1_R",
+					"finger_pinky_0_R",
+					"finger_index_2_R",
+					"finger_index_1_R",
+					"finger_index_0_R",
+					"finger_thumb_2_R",
+					"finger_thumb_1_R",
+					"finger_ring_2_R",
+					"finger_ring_1_R",
+					"finger_ring_0_R",
+					"finger_middle_meta_R",
+					"finger_pinky_meta_R",
+					"finger_index_meta_R",
+					"finger_thumb_0_R",
+					"finger_ring_meta_R",
+					"attachHand_R",
+					"clavicle_R",
+					"arm_upper_R",
+					"arm_lower_R",
+					"hand_R",
+				]
+				m_weights = 
+				[
+					0.5, 0.0, 1.0, 0.0,
+					0.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0,
+				]
+			}
+			m_secondaryWeightLists = 
+			[
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/elite.vnmskel"
+					m_boneIDs = 
+					[
+						"weapon_hand_r",
+					]
+					m_weights = [ 1.0 ]
+				},
+			]
+		},
+		{
+			m_ID = "Defuse"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"wpnHand_L",
+					"wpnHand_R",
+					"wpnTip",
+					"wpnEnd",
+					"wpnPivot",
+					"wpn",
+					"spine_0",
+				]
+				m_weights = 
+				[
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0,
+				]
+			}
+			m_secondaryWeightLists = [  ]
+		},
+		{
+			m_ID = "Defuse_Grenade"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"spine_0",
+					"clavicle_R",
+				]
+				m_weights = [ 1.0, 0.0 ]
+			}
+			m_secondaryWeightLists = [  ]
+		},
+		{
+			m_ID = "ui_inventory_inspect"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"wpnPivot",
+					"pelvis",
+					"neck_0",
+					"spine_0",
+					"spine_3",
+					"spine_2",
+					"spine_1",
+					"root_motion",
+					"arm_upper_L",
+					"arm_upper_R",
+				]
+				m_weights = 
+				[
+					0.0, 1.0, 0.0, 0.81,
+					0.1, 0.41, 0.61, 1.0,
+					0.0, 0.0,
+				]
+			}
+			m_secondaryWeightLists = [  ]
+		},
+		{
+			m_ID = "UpperBody_Ladder"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"wpnHand_L",
+					"wpnHand_R",
+					"wpnTip",
+					"wpnEnd",
+					"wpn",
+					"spine_3",
+				]
+				m_weights = 
+				[
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0,
+				]
+			}
+			m_secondaryWeightLists = [  ]
+		},
+		{
+			m_ID = "Off"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"root_motion",
+				]
+				m_weights = [ 0.0 ]
+			}
+			m_secondaryWeightLists = [  ]
+		},
+		{
+			m_ID = "c4_plant"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"clavicle_R",
+					"clavicle_L",
+					"wpnPivot",
+				]
+				m_weights = [ 1.0, 1.0, 1.0 ]
+			}
+			m_secondaryWeightLists = [  ]
+		},
+		{
+			m_ID = "StutterStep"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/worldmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"root_motion",
+					"leg_lower_R",
+					"leg_lower_L",
+					"leg_upper_R",
+					"ankle_R",
+					"ankle_L",
+					"leg_upper_L",
+				]
+				m_weights = 
+				[
+					1.0, 0.8, 0.8, 0.9,
+					0.5, 0.5, 0.9,
+				]
+			}
+			m_secondaryWeightLists = [  ]
+		},
+	]
+}

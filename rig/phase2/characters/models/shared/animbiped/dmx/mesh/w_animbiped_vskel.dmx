@@ -1,0 +1,1621 @@
+<!-- dmx encoding keyvalues2 4 format model 22 -->
+"DmElement"
+{
+	"id" "elementid" "0eef76a9-2b03-45fe-886c-f5f2541ca0d9"
+	"name" "string" "root"
+	"skeleton" "DmeModel"
+	{
+		"id" "elementid" "37c55cc1-7324-43f8-8ee3-88734145306e"
+		"transform" "DmeTransform"
+		{
+			"id" "elementid" "1ed88926-3a0a-48d3-9b51-678074ba7405"
+			"position" "vector3" "0 0 0"
+			"orientation" "quaternion" "0 0 0 1"
+		}
+
+		"shape" "element" ""
+		"visible" "bool" "1"
+		"children" "element_array" 
+		[
+			"element" "36b013b1-5b2b-43d2-8b6c-4701387edd98"
+		]
+		"jointList" "element_array" 
+		[
+			"element" "36b013b1-5b2b-43d2-8b6c-4701387edd98",
+			"element" "1c938e8b-fd5e-43c0-914a-984c7eb97a84",
+			"element" "02cd25ef-aafa-4b29-8ff2-3d2b166f23dc",
+			"element" "a255ea82-a535-4b2d-92e2-cfd89698efc9",
+			"element" "553828c0-0404-4f5c-a35c-bcf27a686e4c",
+			"element" "44ebf299-5881-49d7-be45-5994bb49be8e",
+			"element" "b94e3328-84b8-4d29-b709-c49a2e84a881",
+			"element" "bc1cd828-bffd-4071-97af-58303230db1c",
+			"element" "bc2f0c7a-f2c4-4abe-bdac-bf714881bf09",
+			"element" "8f3cbd78-3002-4bd6-a7bf-441d6dd84fac",
+			"element" "0bdd95a7-ce20-4ffb-8490-9181a5b5c934",
+			"element" "8c134388-ca8b-47d3-838b-99b46a93846d",
+			"element" "392b5526-119d-49e8-9231-b8442e2da95f",
+			"element" "e304f0e7-3e5c-48e8-8dd6-9d5c89a7e32e",
+			"element" "a8125277-42bf-4f8c-82e2-d0774c741a1f",
+			"element" "4cc9eb62-66a1-4e6d-b49b-6ba501cb1e2d",
+			"element" "8538f1d8-7a9d-4cbd-8d48-5a17c950b2eb",
+			"element" "6d26dd98-9b15-47eb-ae71-8284aaa0b726",
+			"element" "2bd279d2-023e-4012-8ae1-aaa3ab200a1a",
+			"element" "9db340b6-7683-472a-9d56-d85a5007ef01",
+			"element" "f9e057a1-bb9e-475a-8016-c645eeb8949d",
+			"element" "0181e3f4-941b-449e-81c1-c325f4b0a790",
+			"element" "5aaeee9e-3f80-48ce-b886-4723b00f654a",
+			"element" "01b1e5be-fc78-4b52-845f-f598bd05ed4b",
+			"element" "43a862be-1423-455a-9efb-e30a80ef8525",
+			"element" "25410344-ee00-4efa-b58c-a54858b318e9",
+			"element" "ec9c6228-5295-4ec8-bb52-d886a44f53a4",
+			"element" "310cf680-e9e3-4234-a02f-e4e1ee44ac9f",
+			"element" "b8052fed-50fb-498e-84e0-06c9861f91b3",
+			"element" "12c48b3d-1713-48a3-9a26-23720f03d8cc",
+			"element" "4c88bae0-3bfa-4fed-a489-6f81d03389c7",
+			"element" "44712321-2405-4920-92c2-59927df9e039",
+			"element" "854db37a-da40-489a-a29b-b0a4477b1912",
+			"element" "e027d012-d146-42bd-ae55-f7a5599d442c",
+			"element" "0b6fe154-24e1-444b-936a-fb235eea647d",
+			"element" "f6c10f88-a1cd-4777-9ab6-dff6e6bd690d",
+			"element" "93d62c32-8fe7-4102-88af-071ff7faac14",
+			"element" "40334a30-1849-4c59-9a41-eb2013ce9dae",
+			"element" "a5d7d7b3-e1c2-4ff2-9019-953d4282d8de",
+			"element" "fe0b7e6f-d538-46bf-938c-44947a414c38",
+			"element" "bc8bc051-661c-482a-a9ce-50fbb20c8e55",
+			"element" "96e3ab44-118c-44b1-b0ee-f46650e37871",
+			"element" "1258fb9c-d637-4f6d-9feb-db8ea051a519",
+			"element" "bf5ed5ad-94a0-46a0-8b4b-d720c4dc7770",
+			"element" "fe603f6e-f8c6-4a79-b67b-ddc5cd12e9db",
+			"element" "4d96ebf8-631e-41ee-9e4b-f6533b4021e8",
+			"element" "586c2df5-e728-4ff8-9ff8-e1a7e3e00fa7",
+			"element" "1ab556e5-800b-4a50-b06b-97ee2e76f13c",
+			"element" "ed9fc14e-7bc2-4655-aebf-f71cacab51fc",
+			"element" "d21727f7-73ca-47fe-939d-addc4cfa26bd",
+			"element" "b8fe32c2-4443-4685-bf22-faf99044f7d0",
+			"element" "9e512659-367a-4547-bff6-1b41750e65bb",
+			"element" "8d29b7ba-9215-468b-bf07-174fc6edff48",
+			"element" "cb2fd240-1d25-4e28-a3f5-d7a1479ee630",
+			"element" "3ef2a26c-1a10-47ad-9151-d73a34fc8ac3",
+			"element" "f6eaefdc-3562-4401-9b5f-228be55f944a",
+			"element" "d3419bc8-6e09-4d57-844c-39dabda27574",
+			"element" "ccf7d32d-f0f0-45b8-9bd8-c1d057920943",
+			"element" "0acd7971-849e-4756-b66f-30c1cdb3fb36",
+			"element" "f2887459-0524-4c20-8b36-2fc022b0b094",
+			"element" "c96c2ec5-e269-4a74-b4dc-839d77e4eb5b",
+			"element" "6c6f8565-aab6-4154-8297-9aeeb28787d3",
+			"element" "1730864f-d56f-4c71-9bf2-3c876ac6c76f",
+			"element" "c5293404-d637-4fb7-8c73-3057074e6791",
+			"element" "cc970638-ea8e-4255-8bee-810f512b9b84",
+			"element" "2ad552c8-3ada-4734-9161-a84f05a657cd",
+			"element" "99b93e77-2377-4bbf-b9c9-f46c8291a640",
+			"element" "e0e93c5c-c462-43bb-b425-56026be81492",
+			"element" "447b8149-1322-4bed-a571-5a39332685f3",
+			"element" "9a8a81df-2f7f-4f9d-b954-2c5bc04b377d",
+			"element" "00302922-93e5-4dc1-8cd0-4d8749ab6f37",
+			"element" "120cbead-7beb-4fd9-bfd1-744be6c6c7fd",
+			"element" "f73c4c9c-121f-4fd8-8573-7979e87f1d9b",
+			"element" "9c58652d-4357-47f8-ab08-fa00d1a9487a",
+			"element" "1dc50765-ab4c-4d65-9a34-8c81553c27ea"
+		]
+		"baseStates" "element_array" 
+		[
+		]
+		"axisSystem" "DmeAxisSystem"
+		{
+			"id" "elementid" "db2423c4-10bb-4d2b-9d75-d53f91b57da7"
+			"upAxis" "int" "3"
+			"forwardParity" "int" "1"
+			"coordSys" "int" "0"
+		}
+
+	}
+
+	"exportTags" "DmeExportTags"
+	{
+		"id" "elementid" "9a5ced37-50a1-41f7-82cf-dca2b4f45ad7"
+		"name" "string" "exportTags"
+		"app" "string" "sfm"
+		"source" "string" "Generated with Source 2 Viewer 21.2.0.0 - https://valveresourceformat.github.io"
+	}
+
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "36b013b1-5b2b-43d2-8b6c-4701387edd98"
+	"name" "string" "root_motion"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "fbdfa8a9-5abe-43ae-a53e-74873a1aa2ba"
+		"name" "string" "root_motion"
+		"position" "vector3" "0 0 0"
+		"orientation" "quaternion" "0.5 0.4999999404 0.5 0.5000001192"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "1c938e8b-fd5e-43c0-914a-984c7eb97a84",
+		"element" "5aaeee9e-3f80-48ce-b886-4723b00f654a",
+		"element" "f73c4c9c-121f-4fd8-8573-7979e87f1d9b",
+		"element" "9c58652d-4357-47f8-ab08-fa00d1a9487a",
+		"element" "1dc50765-ab4c-4d65-9a34-8c81553c27ea"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "1c938e8b-fd5e-43c0-914a-984c7eb97a84"
+	"name" "string" "pelvis"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "91860f10-5383-485a-8806-332b3e0f9a54"
+		"name" "string" "pelvis"
+		"position" "vector3" "0 42.8248252869 -2.8535499573"
+		"orientation" "quaternion" "0.5000000596 0.4999999702 0.4999999106 0.5000001192"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "02cd25ef-aafa-4b29-8ff2-3d2b166f23dc",
+		"element" "8538f1d8-7a9d-4cbd-8d48-5a17c950b2eb",
+		"element" "9db340b6-7683-472a-9d56-d85a5007ef01"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "02cd25ef-aafa-4b29-8ff2-3d2b166f23dc"
+	"name" "string" "spine_0"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "1440ee4e-4ba2-4c68-8c8b-d6c481856e9c"
+		"name" "string" "spine_0"
+		"position" "vector3" "0.9342002869 0.0905075073 0"
+		"orientation" "quaternion" "-0.0000000149 0 0.0577025115 0.9983338714"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "a255ea82-a535-4b2d-92e2-cfd89698efc9"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "a255ea82-a535-4b2d-92e2-cfd89698efc9"
+	"name" "string" "spine_1"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "c7d30dfe-1f71-4eb5-9a73-05a26b2bcacf"
+		"name" "string" "spine_1"
+		"position" "vector3" "4.0663757324 0 0"
+		"orientation" "quaternion" "-0.0000001937 -0.0000001788 -0.0586110726 0.9982808828"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "553828c0-0404-4f5c-a35c-bcf27a686e4c"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "553828c0-0404-4f5c-a35c-bcf27a686e4c"
+	"name" "string" "spine_2"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "afd126a6-5816-4188-9f25-e31001b0fccb"
+		"name" "string" "spine_2"
+		"position" "vector3" "4.7440795898 0 0"
+		"orientation" "quaternion" "0 0.0000000149 -0.0915303975 0.9958022833"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "44ebf299-5881-49d7-be45-5994bb49be8e"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "44ebf299-5881-49d7-be45-5994bb49be8e"
+	"name" "string" "spine_3"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "a44a0b6d-b107-4103-bcfd-e5c19cccdebf"
+		"name" "string" "spine_3"
+		"position" "vector3" "6.3477745056 0 0"
+		"orientation" "quaternion" "0.0000002086 0.000000149 0.1218779981 0.9925451279"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "b94e3328-84b8-4d29-b709-c49a2e84a881",
+		"element" "bc2f0c7a-f2c4-4abe-bdac-bf714881bf09",
+		"element" "392b5526-119d-49e8-9231-b8442e2da95f"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "b94e3328-84b8-4d29-b709-c49a2e84a881"
+	"name" "string" "neck_0"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "4a1c04df-7f76-4be7-b6e3-f3a1c6caef16"
+		"name" "string" "neck_0"
+		"position" "vector3" "6.5152130127 0 0"
+		"orientation" "quaternion" "0.0000000149 -0.0000000298 0.1217431128 0.992561698"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "bc1cd828-bffd-4071-97af-58303230db1c"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "bc1cd828-bffd-4071-97af-58303230db1c"
+	"name" "string" "head_0"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "aa6d6598-feea-4ef7-8f18-283a995da54e"
+		"name" "string" "head_0"
+		"position" "vector3" "5.7621688843 0 0"
+		"orientation" "quaternion" "0.0000000447 0.0000000149 -0.151078105 0.988521874"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "bc2f0c7a-f2c4-4abe-bdac-bf714881bf09"
+	"name" "string" "clavicle_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "0ceb7f9d-e666-4fb6-a8f0-9c4742458da7"
+		"name" "string" "clavicle_L"
+		"position" "vector3" "4.3115501404 3.0052924156 1.2704886198"
+		"orientation" "quaternion" "0.1611373723 -0.7600682974 -0.1667894721 0.6070521474"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "8f3cbd78-3002-4bd6-a7bf-441d6dd84fac"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "8f3cbd78-3002-4bd6-a7bf-441d6dd84fac"
+	"name" "string" "arm_upper_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "3d828050-e2c9-4cbc-82b0-5be49b471bda"
+		"name" "string" "arm_upper_L"
+		"position" "vector3" "6.7999153137 0 0"
+		"orientation" "quaternion" "0.1646829993 -0.2985955179 0.2015972883 0.9181932211"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "0bdd95a7-ce20-4ffb-8490-9181a5b5c934"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "0bdd95a7-ce20-4ffb-8490-9181a5b5c934"
+	"name" "string" "arm_lower_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "f8b866fa-d920-44fc-b1a8-446660cc8c52"
+		"name" "string" "arm_lower_L"
+		"position" "vector3" "11.7869491577 0 0"
+		"orientation" "quaternion" "-0.0000000596 -0.000000149 0.1998620629 0.9798241258"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "8c134388-ca8b-47d3-838b-99b46a93846d"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "8c134388-ca8b-47d3-838b-99b46a93846d"
+	"name" "string" "hand_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "ff1879ca-385c-4443-8da6-ba723f4dac37"
+		"name" "string" "hand_L"
+		"position" "vector3" "11.0825405121 0 0"
+		"orientation" "quaternion" "0.6942864656 -0.051539138 0.0094666556 0.7177885771"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "b8052fed-50fb-498e-84e0-06c9861f91b3",
+		"element" "854db37a-da40-489a-a29b-b0a4477b1912",
+		"element" "93d62c32-8fe7-4102-88af-071ff7faac14",
+		"element" "bc8bc051-661c-482a-a9ce-50fbb20c8e55",
+		"element" "bf5ed5ad-94a0-46a0-8b4b-d720c4dc7770",
+		"element" "1ab556e5-800b-4a50-b06b-97ee2e76f13c"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "b8052fed-50fb-498e-84e0-06c9861f91b3"
+	"name" "string" "finger_middle_meta_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "45f6e70f-49e7-4dd2-a9bd-170da490d444"
+		"name" "string" "finger_middle_meta_L"
+		"position" "vector3" "1.297296524 -0.1359443665 -0.2693859339"
+		"orientation" "quaternion" "0.0252848044 0.0029459894 -0.037282601 0.9989805222"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "12c48b3d-1713-48a3-9a26-23720f03d8cc"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "12c48b3d-1713-48a3-9a26-23720f03d8cc"
+	"name" "string" "finger_middle_0_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "eec35b07-f9ac-4a56-8628-38b52f27680d"
+		"name" "string" "finger_middle_0_L"
+		"position" "vector3" "2.8064613342 0 0"
+		"orientation" "quaternion" "-0.0056133824 -0.002772063 0.1917463988 0.9814245701"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "4c88bae0-3bfa-4fed-a489-6f81d03389c7"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "4c88bae0-3bfa-4fed-a489-6f81d03389c7"
+	"name" "string" "finger_middle_1_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "fd3c5adc-27eb-4fe6-8a56-6ebc1a069146"
+		"name" "string" "finger_middle_1_L"
+		"position" "vector3" "1.9179992676 0 0"
+		"orientation" "quaternion" "0.0015560612 0.0021750033 0.1806418449 0.9835454226"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "44712321-2405-4920-92c2-59927df9e039"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "44712321-2405-4920-92c2-59927df9e039"
+	"name" "string" "finger_middle_2_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "2438f73c-cfcc-4878-8bc0-3c1b2d87adbb"
+		"name" "string" "finger_middle_2_L"
+		"position" "vector3" "1.5181541443 0 0"
+		"orientation" "quaternion" "0.0056842417 -0.003187269 0.095612213 0.9953973293"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "854db37a-da40-489a-a29b-b0a4477b1912"
+	"name" "string" "finger_pinky_meta_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "402bc7b7-28a9-4c3f-b385-a45910b5ecfd"
+		"name" "string" "finger_pinky_meta_L"
+		"position" "vector3" "1.2812595367 0.2616653442 0.9983853102"
+		"orientation" "quaternion" "-0.1466651261 -0.1580755413 -0.0004514009 0.9764739275"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "e027d012-d146-42bd-ae55-f7a5599d442c"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "e027d012-d146-42bd-ae55-f7a5599d442c"
+	"name" "string" "finger_pinky_0_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "ea021aaa-fd46-46bb-8e80-eea60ab545d7"
+		"name" "string" "finger_pinky_0_L"
+		"position" "vector3" "2.1701984406 0 0"
+		"orientation" "quaternion" "-0.0447272062 -0.0136356354 0.1274111718 0.9907472134"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "0b6fe154-24e1-444b-936a-fb235eea647d"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "0b6fe154-24e1-444b-936a-fb235eea647d"
+	"name" "string" "finger_pinky_1_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "cfbd2d40-8dac-4b1e-acfc-f0836c214cfe"
+		"name" "string" "finger_pinky_1_L"
+		"position" "vector3" "1.6741809845 0 0"
+		"orientation" "quaternion" "-0.0007622242 0.0045341253 0.154057011 0.9880512953"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "f6c10f88-a1cd-4777-9ab6-dff6e6bd690d"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "f6c10f88-a1cd-4777-9ab6-dff6e6bd690d"
+	"name" "string" "finger_pinky_2_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "53b346b0-b1bd-4429-b98e-a4cadf6eb64e"
+		"name" "string" "finger_pinky_2_L"
+		"position" "vector3" "0.8263587952 0 0"
+		"orientation" "quaternion" "0.0227231029 -0.0087204864 0.0374338962 0.9990026951"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "93d62c32-8fe7-4102-88af-071ff7faac14"
+	"name" "string" "finger_index_meta_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "4b746319-2e52-418e-aefb-bb2af8f1f3e8"
+		"name" "string" "finger_index_meta_L"
+		"position" "vector3" "1.1935920715 -0.08203125 -0.9667958021"
+		"orientation" "quaternion" "0.1302617341 0.0941366181 -0.0500098728 0.9857328534"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "40334a30-1849-4c59-9a41-eb2013ce9dae"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "40334a30-1849-4c59-9a41-eb2013ce9dae"
+	"name" "string" "finger_index_0_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "43c899db-89a7-4368-bf74-d0331c08bfbf"
+		"name" "string" "finger_index_0_L"
+		"position" "vector3" "2.8664169312 0 0"
+		"orientation" "quaternion" "-0.060116034 -0.0288980007 0.2136383355 0.9746330976"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "a5d7d7b3-e1c2-4ff2-9019-953d4282d8de"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "a5d7d7b3-e1c2-4ff2-9019-953d4282d8de"
+	"name" "string" "finger_index_1_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "4d610932-141b-4fe5-b6fd-b11fa1bc1f19"
+		"name" "string" "finger_index_1_L"
+		"position" "vector3" "1.9072341919 0 0"
+		"orientation" "quaternion" "0.0001568869 0.0003404319 0.1839473248 0.9829360843"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "fe0b7e6f-d538-46bf-938c-44947a414c38"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "fe0b7e6f-d538-46bf-938c-44947a414c38"
+	"name" "string" "finger_index_2_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "6cbb9afb-189d-48f4-b6a5-0680b38a46e4"
+		"name" "string" "finger_index_2_L"
+		"position" "vector3" "1.3015518188 0 0"
+		"orientation" "quaternion" "0.0012656598 -0.0005870163 0.0558641516 0.9984374046"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "bc8bc051-661c-482a-a9ce-50fbb20c8e55"
+	"name" "string" "finger_thumb_0_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "fb6a9d57-cea7-4f5f-b599-01f97414402d"
+		"name" "string" "finger_thumb_0_L"
+		"position" "vector3" "1.257068634 0.6252326965 -1.2968659401"
+		"orientation" "quaternion" "0.6287045479 0.3559662402 -0.062060833 0.6885979772"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "96e3ab44-118c-44b1-b0ee-f46650e37871"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "96e3ab44-118c-44b1-b0ee-f46650e37871"
+	"name" "string" "finger_thumb_1_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "3362638e-aa86-4274-924f-3fbb20c611c1"
+		"name" "string" "finger_thumb_1_L"
+		"position" "vector3" "1.8559207916 0 0"
+		"orientation" "quaternion" "-0.0022364706 -0.0037277937 0.2128661424 0.9770717025"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "1258fb9c-d637-4f6d-9feb-db8ea051a519"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "1258fb9c-d637-4f6d-9feb-db8ea051a519"
+	"name" "string" "finger_thumb_2_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "8f737bea-bfa1-4efd-9223-5823bd7e3a11"
+		"name" "string" "finger_thumb_2_L"
+		"position" "vector3" "1.4771842957 0 0"
+		"orientation" "quaternion" "-0.0058691204 0.0048855841 0.1421473324 0.9898160696"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "bf5ed5ad-94a0-46a0-8b4b-d720c4dc7770"
+	"name" "string" "finger_ring_meta_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "49dca282-2e96-4b48-9834-3b49b2dee2e9"
+		"name" "string" "finger_ring_meta_L"
+		"position" "vector3" "1.2812786102 -0.0282897949 0.3508602381"
+		"orientation" "quaternion" "-0.0003047809 -0.0720537901 -0.0130367577 0.9973155856"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "fe603f6e-f8c6-4a79-b67b-ddc5cd12e9db"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "fe603f6e-f8c6-4a79-b67b-ddc5cd12e9db"
+	"name" "string" "finger_ring_0_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "164988e7-6cd2-4676-9aba-77f0d5ae5997"
+		"name" "string" "finger_ring_0_L"
+		"position" "vector3" "2.5436592102 0 0"
+		"orientation" "quaternion" "-0.0436828993 -0.0196773112 0.1820841283 0.9821150899"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "4d96ebf8-631e-41ee-9e4b-f6533b4021e8"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "4d96ebf8-631e-41ee-9e4b-f6533b4021e8"
+	"name" "string" "finger_ring_1_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "e9b9bc4f-9b77-4004-971a-b6044df0757f"
+		"name" "string" "finger_ring_1_L"
+		"position" "vector3" "1.8806610107 0 0"
+		"orientation" "quaternion" "-0.0000879355 -0.000169307 0.2042324096 0.9789224267"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "586c2df5-e728-4ff8-9ff8-e1a7e3e00fa7"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "586c2df5-e728-4ff8-9ff8-e1a7e3e00fa7"
+	"name" "string" "finger_ring_2_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "3db802a3-3bd0-4564-9588-43b542f92905"
+		"name" "string" "finger_ring_2_L"
+		"position" "vector3" "1.3225288391 0 0"
+		"orientation" "quaternion" "-0.000744231 0.0003140271 0.0204415619 0.9997907281"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "1ab556e5-800b-4a50-b06b-97ee2e76f13c"
+	"name" "string" "attachHand_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "c9e08b93-cdac-47c3-af67-43c1a87a2366"
+		"name" "string" "attachHand_L"
+		"position" "vector3" "3.9073581696 1.2005157471 -0.2093808651"
+		"orientation" "quaternion" "-0.535499692 0.52124089 -0.4999138117 0.4377604723"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "392b5526-119d-49e8-9231-b8442e2da95f"
+	"name" "string" "clavicle_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "ba3b8fa0-c532-4f3d-8f10-e0ddaa977f85"
+		"name" "string" "clavicle_R"
+		"position" "vector3" "4.3115615845 3.0052905083 -1.2704962492"
+		"orientation" "quaternion" "0.7600682974 0.1611377597 0.6070520878 0.1667890549"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "e304f0e7-3e5c-48e8-8dd6-9d5c89a7e32e"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "e304f0e7-3e5c-48e8-8dd6-9d5c89a7e32e"
+	"name" "string" "arm_upper_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "9d748f27-b50b-4a04-a6b4-dce2bd06f565"
+		"name" "string" "arm_upper_R"
+		"position" "vector3" "-6.79991436 0 0"
+		"orientation" "quaternion" "0.164683044 -0.2985953689 0.2015973479 0.9181932807"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "a8125277-42bf-4f8c-82e2-d0774c741a1f"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "a8125277-42bf-4f8c-82e2-d0774c741a1f"
+	"name" "string" "arm_lower_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "56771cc5-f91b-48fb-955a-deabd127c334"
+		"name" "string" "arm_lower_R"
+		"position" "vector3" "-11.786945343 0 0"
+		"orientation" "quaternion" "-0.0000000447 0.0000000596 0.1998623908 0.979823947"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "4cc9eb62-66a1-4e6d-b49b-6ba501cb1e2d"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "4cc9eb62-66a1-4e6d-b49b-6ba501cb1e2d"
+	"name" "string" "hand_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "a9ef4094-f8c5-4fc7-b91e-e871b5238b67"
+		"name" "string" "hand_R"
+		"position" "vector3" "-11.0825061798 0 0"
+		"orientation" "quaternion" "0.694286108 -0.051538974 0.0094668269 0.7177889347"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "ed9fc14e-7bc2-4655-aebf-f71cacab51fc",
+		"element" "8d29b7ba-9215-468b-bf07-174fc6edff48",
+		"element" "d3419bc8-6e09-4d57-844c-39dabda27574",
+		"element" "c96c2ec5-e269-4a74-b4dc-839d77e4eb5b",
+		"element" "c5293404-d637-4fb7-8c73-3057074e6791",
+		"element" "e0e93c5c-c462-43bb-b425-56026be81492"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "ed9fc14e-7bc2-4655-aebf-f71cacab51fc"
+	"name" "string" "finger_middle_meta_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "dd252f68-8d29-444d-b44c-71f01e56403c"
+		"name" "string" "finger_middle_meta_R"
+		"position" "vector3" "-1.2973194122 0.1359939575 0.2693891525"
+		"orientation" "quaternion" "0.0252850503 0.0029461086 -0.0372825488 0.9989805222"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "d21727f7-73ca-47fe-939d-addc4cfa26bd"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "d21727f7-73ca-47fe-939d-addc4cfa26bd"
+	"name" "string" "finger_middle_0_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "f4a12bb2-9eb1-431e-9d61-119e782e0696"
+		"name" "string" "finger_middle_0_R"
+		"position" "vector3" "-2.8065032959 0 0"
+		"orientation" "quaternion" "-0.005613327 -0.0027718842 0.1917464286 0.9814245701"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "b8fe32c2-4443-4685-bf22-faf99044f7d0"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "b8fe32c2-4443-4685-bf22-faf99044f7d0"
+	"name" "string" "finger_middle_1_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "92147836-2840-4805-8935-07879e6b3948"
+		"name" "string" "finger_middle_1_R"
+		"position" "vector3" "-1.9179878235 0 0"
+		"orientation" "quaternion" "0.0015559904 0.0021750927 0.1806419641 0.9835453033"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "9e512659-367a-4547-bff6-1b41750e65bb"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "9e512659-367a-4547-bff6-1b41750e65bb"
+	"name" "string" "finger_middle_2_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "aaaca8b9-c358-41a8-bfb7-af9e37cc3998"
+		"name" "string" "finger_middle_2_R"
+		"position" "vector3" "-1.5181274414 0 0"
+		"orientation" "quaternion" "0.005684658 -0.0031872392 0.095612362 0.9953973293"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "8d29b7ba-9215-468b-bf07-174fc6edff48"
+	"name" "string" "finger_pinky_meta_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "9e0f676a-87f9-493f-b22b-a1a830f02ddd"
+		"name" "string" "finger_pinky_meta_R"
+		"position" "vector3" "-1.2812576294 -0.2616996765 -0.9983632565"
+		"orientation" "quaternion" "-0.1466647685 -0.1580755711 -0.0004513859 0.9764739871"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "cb2fd240-1d25-4e28-a3f5-d7a1479ee630"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "cb2fd240-1d25-4e28-a3f5-d7a1479ee630"
+	"name" "string" "finger_pinky_0_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "2bbc8384-ae49-415f-89f4-aee961b9470b"
+		"name" "string" "finger_pinky_0_R"
+		"position" "vector3" "-2.170167923 0 0"
+		"orientation" "quaternion" "-0.044727318 -0.013635546 0.1274113059 0.9907472134"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "3ef2a26c-1a10-47ad-9151-d73a34fc8ac3"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "3ef2a26c-1a10-47ad-9151-d73a34fc8ac3"
+	"name" "string" "finger_pinky_1_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "6d093efb-10f6-4214-a695-a2d8c9a42214"
+		"name" "string" "finger_pinky_1_R"
+		"position" "vector3" "-1.6742534637 0 0"
+		"orientation" "quaternion" "-0.0007620603 0.0045342147 0.1540571749 0.9880512953"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "f6eaefdc-3562-4401-9b5f-228be55f944a"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "f6eaefdc-3562-4401-9b5f-228be55f944a"
+	"name" "string" "finger_pinky_2_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "ac741c55-74d2-4cac-925d-7badcfc1801e"
+		"name" "string" "finger_pinky_2_R"
+		"position" "vector3" "-0.8263435364 0 0"
+		"orientation" "quaternion" "0.0227232426 -0.0087204278 0.0374341272 0.9990026951"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "d3419bc8-6e09-4d57-844c-39dabda27574"
+	"name" "string" "finger_index_meta_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "a84c209b-875a-4bff-abad-9651b03157f5"
+		"name" "string" "finger_index_meta_R"
+		"position" "vector3" "-1.1935768127 0.0820007324 0.9668160081"
+		"orientation" "quaternion" "0.1302617788 0.0941368639 -0.0500098765 0.9857327938"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "ccf7d32d-f0f0-45b8-9bd8-c1d057920943"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "ccf7d32d-f0f0-45b8-9bd8-c1d057920943"
+	"name" "string" "finger_index_0_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "508350bd-e1e2-4663-af87-160e885e425b"
+		"name" "string" "finger_index_0_R"
+		"position" "vector3" "-2.8664474487 0 0"
+		"orientation" "quaternion" "-0.0601157844 -0.0288977623 0.2136384249 0.9746330976"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "0acd7971-849e-4756-b66f-30c1cdb3fb36"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "0acd7971-849e-4756-b66f-30c1cdb3fb36"
+	"name" "string" "finger_index_1_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "2cc6d2b1-4a4a-4116-a7cc-6f6ee6bc7034"
+		"name" "string" "finger_index_1_R"
+		"position" "vector3" "-1.9072799683 0 0"
+		"orientation" "quaternion" "0.0001566559 0.0003404915 0.1839475483 0.9829360247"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "f2887459-0524-4c20-8b36-2fc022b0b094"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "f2887459-0524-4c20-8b36-2fc022b0b094"
+	"name" "string" "finger_index_2_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "73bdf132-79f2-4366-86d3-a3bcdf1122d7"
+		"name" "string" "finger_index_2_R"
+		"position" "vector3" "-1.3015174866 0 0"
+		"orientation" "quaternion" "0.0012661665 -0.0005868971 0.0558643937 0.9984374046"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "c96c2ec5-e269-4a74-b4dc-839d77e4eb5b"
+	"name" "string" "finger_thumb_0_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "85500f58-c324-418e-b573-7691b7c33980"
+		"name" "string" "finger_thumb_0_R"
+		"position" "vector3" "-1.257106781 -0.6252365112 1.2968699932"
+		"orientation" "quaternion" "0.6287047267 0.3559664488 -0.0620608032 0.6885976791"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "6c6f8565-aab6-4154-8297-9aeeb28787d3"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "6c6f8565-aab6-4154-8297-9aeeb28787d3"
+	"name" "string" "finger_thumb_1_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "b936c1f9-c566-41bc-9527-f0785a9a11de"
+		"name" "string" "finger_thumb_1_R"
+		"position" "vector3" "-1.8559646606 0 0"
+		"orientation" "quaternion" "-0.0022366643 -0.0037276892 0.2128659487 0.9770717621"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "1730864f-d56f-4c71-9bf2-3c876ac6c76f"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "1730864f-d56f-4c71-9bf2-3c876ac6c76f"
+	"name" "string" "finger_thumb_2_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "800a1274-9ab2-4b04-907a-68f63cb69205"
+		"name" "string" "finger_thumb_2_R"
+		"position" "vector3" "-1.4771537781 0 0"
+		"orientation" "quaternion" "-0.0058693588 0.0048856437 0.1421471685 0.9898161292"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "c5293404-d637-4fb7-8c73-3057074e6791"
+	"name" "string" "finger_ring_meta_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "795bb74f-6578-4ea8-975f-753f023e3c4d"
+		"name" "string" "finger_ring_meta_R"
+		"position" "vector3" "-1.2813224792 0.0282859802 -0.3508553505"
+		"orientation" "quaternion" "-0.0003047585 -0.0720536113 -0.0130367801 0.997315526"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "cc970638-ea8e-4255-8bee-810f512b9b84"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "cc970638-ea8e-4255-8bee-810f512b9b84"
+	"name" "string" "finger_ring_0_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "91a229aa-9f63-4814-a786-6f5ec3452553"
+		"name" "string" "finger_ring_0_R"
+		"position" "vector3" "-2.5436401367 0 0"
+		"orientation" "quaternion" "-0.0436828732 -0.0196772814 0.1820842028 0.9821150303"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "2ad552c8-3ada-4734-9161-a84f05a657cd"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "2ad552c8-3ada-4734-9161-a84f05a657cd"
+	"name" "string" "finger_ring_1_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "814c4f4e-cbd3-4c9f-972e-1a9284938ef9"
+		"name" "string" "finger_ring_1_R"
+		"position" "vector3" "-1.8806648254 0 0"
+		"orientation" "quaternion" "-0.0000876859 -0.0001693368 0.2042326033 0.9789223671"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "99b93e77-2377-4bbf-b9c9-f46c8291a640"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "99b93e77-2377-4bbf-b9c9-f46c8291a640"
+	"name" "string" "finger_ring_2_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "7dc226c4-2739-4591-868b-c3d3d1e1dd96"
+		"name" "string" "finger_ring_2_R"
+		"position" "vector3" "-1.3225517273 0 0"
+		"orientation" "quaternion" "-0.0007441305 0.0003140271 0.0204417855 0.9997907877"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "e0e93c5c-c462-43bb-b425-56026be81492"
+	"name" "string" "attachHand_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "86a09888-afe1-41f4-bc81-d5efa0ef938d"
+		"name" "string" "attachHand_R"
+		"position" "vector3" "-3.9073925018 -1.2005691528 0.209384203"
+		"orientation" "quaternion" "0.4377603233 -0.4999135137 -0.5212410092 0.5355000496"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "8538f1d8-7a9d-4cbd-8d48-5a17c950b2eb"
+	"name" "string" "leg_upper_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "54169fe6-2e7a-46ce-a87b-5edb8a6368ac"
+		"name" "string" "leg_upper_L"
+		"position" "vector3" "-3.7713851929 0.9134817123 3.694229126"
+		"orientation" "quaternion" "0.0187034737 -0.1307141483 0.9911955595 0.0097610941"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "6d26dd98-9b15-47eb-ae71-8284aaa0b726"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "6d26dd98-9b15-47eb-ae71-8284aaa0b726"
+	"name" "string" "leg_lower_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "6609f9e8-6ae6-4664-94f2-1b635d5159d6"
+		"name" "string" "leg_lower_L"
+		"position" "vector3" "17.9029483795 0 0"
+		"orientation" "quaternion" "-0.0000000298 0.0000000298 0.0642329156 0.9979349375"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "2bd279d2-023e-4012-8ae1-aaa3ab200a1a"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "2bd279d2-023e-4012-8ae1-aaa3ab200a1a"
+	"name" "string" "ankle_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "d0b3f84a-329b-46e0-aff6-71afee53df3c"
+		"name" "string" "ankle_L"
+		"position" "vector3" "16.9372386932 0 0"
+		"orientation" "quaternion" "0.8320592046 -0.5543299913 -0.017847864 -0.0087883947"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "447b8149-1322-4bed-a571-5a39332685f3",
+		"element" "9a8a81df-2f7f-4f9d-b954-2c5bc04b377d"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "447b8149-1322-4bed-a571-5a39332685f3"
+	"name" "string" "ball_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "dad201e1-139d-4bb9-a6d5-93e77bc9c7b8"
+		"name" "string" "ball_L"
+		"position" "vector3" "6.3296318054 0 0"
+		"orientation" "quaternion" "-0.0000001104 0.0000000596 0.2476213723 0.9688569307"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "9a8a81df-2f7f-4f9d-b954-2c5bc04b377d"
+	"name" "string" "attachFoot_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "abd4873e-5f94-4b11-bb2c-33423bf7cd4c"
+		"name" "string" "attachFoot_L"
+		"position" "vector3" "-0.5235462189 -5.2234239578 -0.0091757774"
+		"orientation" "quaternion" "-0.1800304055 0.6886854172 0.1700929999 0.6814468503"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "9db340b6-7683-472a-9d56-d85a5007ef01"
+	"name" "string" "leg_upper_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "77507327-08df-4b64-8e0c-9b166323ed4c"
+		"name" "string" "leg_upper_R"
+		"position" "vector3" "-3.7714385986 0.913482666 -3.694229126"
+		"orientation" "quaternion" "-0.130714342 -0.0187034886 -0.0097611239 0.9911955595"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "f9e057a1-bb9e-475a-8016-c645eeb8949d"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "f9e057a1-bb9e-475a-8016-c645eeb8949d"
+	"name" "string" "leg_lower_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "4800fb8f-162c-4f26-b017-cd3e0cb16fd0"
+		"name" "string" "leg_lower_R"
+		"position" "vector3" "-17.9029426575 0 0"
+		"orientation" "quaternion" "0.0000000447 0 0.0642330348 0.9979349375"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "0181e3f4-941b-449e-81c1-c325f4b0a790"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "0181e3f4-941b-449e-81c1-c325f4b0a790"
+	"name" "string" "ankle_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "02fdbfef-3cd6-47ed-8ee7-0741349ce41a"
+		"name" "string" "ankle_R"
+		"position" "vector3" "-16.9371948242 0 0"
+		"orientation" "quaternion" "0.8320592642 -0.5543299317 -0.0178479124 -0.0087884972"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "00302922-93e5-4dc1-8cd0-4d8749ab6f37",
+		"element" "120cbead-7beb-4fd9-bfd1-744be6c6c7fd"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "00302922-93e5-4dc1-8cd0-4d8749ab6f37"
+	"name" "string" "ball_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "b66b8094-0bb2-4400-a5c4-d0fbd7565118"
+		"name" "string" "ball_R"
+		"position" "vector3" "-6.3296308517 0 0"
+		"orientation" "quaternion" "0.0000000596 0.0000001043 0.2476211339 0.9688569903"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "120cbead-7beb-4fd9-bfd1-744be6c6c7fd"
+	"name" "string" "attachFoot_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "5d9c5167-33d1-4456-a4d8-883537f156a6"
+		"name" "string" "attachFoot_R"
+		"position" "vector3" "0.5235409737 5.2234230042 0.0091757774"
+		"orientation" "quaternion" "0.6770314574 0.1689366996 -0.6930276155 0.1811119765"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "5aaeee9e-3f80-48ce-b886-4723b00f654a"
+	"name" "string" "wpnPivot"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "407eb946-453c-4c00-87ec-8d62a5ea39fd"
+		"name" "string" "wpnPivot"
+		"position" "vector3" "0 58.7816848755 -3.4716949463"
+		"orientation" "quaternion" "-0.0000000298 -0.0000000298 -0.0000000298 1"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "01b1e5be-fc78-4b52-845f-f598bd05ed4b"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "01b1e5be-fc78-4b52-845f-f598bd05ed4b"
+	"name" "string" "wpn"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "bd43fd57-08e0-46a6-8c80-01d31440e92e"
+		"name" "string" "wpn"
+		"position" "vector3" "0 0 15.0000076294"
+		"orientation" "quaternion" "-0.4999999702 -0.4999999702 -0.5 0.5000001192"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+		"element" "43a862be-1423-455a-9efb-e30a80ef8525",
+		"element" "25410344-ee00-4efa-b58c-a54858b318e9",
+		"element" "ec9c6228-5295-4ec8-bb52-d886a44f53a4",
+		"element" "310cf680-e9e3-4234-a02f-e4e1ee44ac9f"
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "43a862be-1423-455a-9efb-e30a80ef8525"
+	"name" "string" "wpnHand_L"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "66835e1f-8b31-4e32-99dd-6c282ef575ca"
+		"name" "string" "wpnHand_L"
+		"position" "vector3" "0 6 -4"
+		"orientation" "quaternion" "0.5 0.4999999702 0.5 0.5000001788"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "25410344-ee00-4efa-b58c-a54858b318e9"
+	"name" "string" "wpnHand_R"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "df900933-11cf-46c2-90be-593e9a244f09"
+		"name" "string" "wpnHand_R"
+		"position" "vector3" "0 -6 -4"
+		"orientation" "quaternion" "0.5 0.4999999702 0.5 0.5000001788"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "ec9c6228-5295-4ec8-bb52-d886a44f53a4"
+	"name" "string" "wpnTip"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "e2df994b-9e68-47c0-a352-ff6299a42594"
+		"name" "string" "wpnTip"
+		"position" "vector3" "6.0000009537 0 0"
+		"orientation" "quaternion" "0.5 0.4999999702 0.5 0.5000001788"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "310cf680-e9e3-4234-a02f-e4e1ee44ac9f"
+	"name" "string" "wpnEnd"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "b6f19156-7e7e-41e3-bdc6-ff9d5bbfa366"
+		"name" "string" "wpnEnd"
+		"position" "vector3" "-6 0 0"
+		"orientation" "quaternion" "0.5 0.4999999702 0.5 0.5000001788"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "f73c4c9c-121f-4fd8-8573-7979e87f1d9b"
+	"name" "string" "wpnAimIntent"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "bc94528c-351f-42a6-8a1d-71bf0114e198"
+		"name" "string" "wpnAimIntent"
+		"position" "vector3" "0 0 0"
+		"orientation" "quaternion" "-0.0000000298 -0.0000000298 -0.0000000298 1"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "9c58652d-4357-47f8-ab08-fa00d1a9487a"
+	"name" "string" "attachWorld"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "f97797d4-2400-467e-93ee-0ca12b4a95dc"
+		"name" "string" "attachWorld"
+		"position" "vector3" "0 0 0"
+		"orientation" "quaternion" "-0.0000000298 -0.0000000298 -0.0000000298 1"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+
+"DmeJoint"
+{
+	"id" "elementid" "1dc50765-ab4c-4d65-9a34-8c81553c27ea"
+	"name" "string" "camera"
+	"transform" "DmeTransform"
+	{
+		"id" "elementid" "d5367cd9-7262-497e-9c07-e38d3ba6b6b2"
+		"name" "string" "camera"
+		"position" "vector3" "0 70.784576416 -1.3649749756"
+		"orientation" "quaternion" "-0.0000000298 -0.0000000298 -0.0000000298 1"
+	}
+
+	"shape" "element" ""
+	"visible" "bool" "1"
+	"children" "element_array" 
+	[
+	]
+}
+

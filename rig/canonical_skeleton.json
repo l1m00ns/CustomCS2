@@ -1,0 +1,298 @@
+[
+  {
+    "name": "root_motion",
+    "parent": "-"
+  },
+  {
+    "name": "pelvis",
+    "parent": "root_motion"
+  },
+  {
+    "name": "spine_0",
+    "parent": "pelvis"
+  },
+  {
+    "name": "spine_1",
+    "parent": "spine_0"
+  },
+  {
+    "name": "spine_2",
+    "parent": "spine_1"
+  },
+  {
+    "name": "spine_3",
+    "parent": "spine_2"
+  },
+  {
+    "name": "neck_0",
+    "parent": "spine_3"
+  },
+  {
+    "name": "head_0",
+    "parent": "neck_0"
+  },
+  {
+    "name": "clavicle_L",
+    "parent": "spine_3"
+  },
+  {
+    "name": "arm_upper_L",
+    "parent": "clavicle_L"
+  },
+  {
+    "name": "arm_lower_L",
+    "parent": "arm_upper_L"
+  },
+  {
+    "name": "hand_L",
+    "parent": "arm_lower_L"
+  },
+  {
+    "name": "clavicle_R",
+    "parent": "spine_3"
+  },
+  {
+    "name": "arm_upper_R",
+    "parent": "clavicle_R"
+  },
+  {
+    "name": "arm_lower_R",
+    "parent": "arm_upper_R"
+  },
+  {
+    "name": "hand_R",
+    "parent": "arm_lower_R"
+  },
+  {
+    "name": "leg_upper_L",
+    "parent": "pelvis"
+  },
+  {
+    "name": "leg_lower_L",
+    "parent": "leg_upper_L"
+  },
+  {
+    "name": "ankle_L",
+    "parent": "leg_lower_L"
+  },
+  {
+    "name": "leg_upper_R",
+    "parent": "pelvis"
+  },
+  {
+    "name": "leg_lower_R",
+    "parent": "leg_upper_R"
+  },
+  {
+    "name": "ankle_R",
+    "parent": "leg_lower_R"
+  },
+  {
+    "name": "wpnPivot",
+    "parent": "root_motion"
+  },
+  {
+    "name": "wpn",
+    "parent": "wpnPivot"
+  },
+  {
+    "name": "wpnHand_L",
+    "parent": "wpn"
+  },
+  {
+    "name": "wpnHand_R",
+    "parent": "wpn"
+  },
+  {
+    "name": "wpnTip",
+    "parent": "wpn"
+  },
+  {
+    "name": "wpnEnd",
+    "parent": "wpn"
+  },
+  {
+    "name": "finger_middle_meta_L",
+    "parent": "hand_L"
+  },
+  {
+    "name": "finger_middle_0_L",
+    "parent": "finger_middle_meta_L"
+  },
+  {
+    "name": "finger_middle_1_L",
+    "parent": "finger_middle_0_L"
+  },
+  {
+    "name": "finger_middle_2_L",
+    "parent": "finger_middle_1_L"
+  },
+  {
+    "name": "finger_pinky_meta_L",
+    "parent": "hand_L"
+  },
+  {
+    "name": "finger_pinky_0_L",
+    "parent": "finger_pinky_meta_L"
+  },
+  {
+    "name": "finger_pinky_1_L",
+    "parent": "finger_pinky_0_L"
+  },
+  {
+    "name": "finger_pinky_2_L",
+    "parent": "finger_pinky_1_L"
+  },
+  {
+    "name": "finger_index_meta_L",
+    "parent": "hand_L"
+  },
+  {
+    "name": "finger_index_0_L",
+    "parent": "finger_index_meta_L"
+  },
+  {
+    "name": "finger_index_1_L",
+    "parent": "finger_index_0_L"
+  },
+  {
+    "name": "finger_index_2_L",
+    "parent": "finger_index_1_L"
+  },
+  {
+    "name": "finger_thumb_0_L",
+    "parent": "hand_L"
+  },
+  {
+    "name": "finger_thumb_1_L",
+    "parent": "finger_thumb_0_L"
+  },
+  {
+    "name": "finger_thumb_2_L",
+    "parent": "finger_thumb_1_L"
+  },
+  {
+    "name": "finger_ring_meta_L",
+    "parent": "hand_L"
+  },
+  {
+    "name": "finger_ring_0_L",
+    "parent": "finger_ring_meta_L"
+  },
+  {
+    "name": "finger_ring_1_L",
+    "parent": "finger_ring_0_L"
+  },
+  {
+    "name": "finger_ring_2_L",
+    "parent": "finger_ring_1_L"
+  },
+  {
+    "name": "attachHand_L",
+    "parent": "hand_L"
+  },
+  {
+    "name": "finger_middle_meta_R",
+    "parent": "hand_R"
+  },
+  {
+    "name": "finger_middle_0_R",
+    "parent": "finger_middle_meta_R"
+  },
+  {
+    "name": "finger_middle_1_R",
+    "parent": "finger_middle_0_R"
+  },
+  {
+    "name": "finger_middle_2_R",
+    "parent": "finger_middle_1_R"
+  },
+  {
+    "name": "finger_pinky_meta_R",
+    "parent": "hand_R"
+  },
+  {
+    "name": "finger_pinky_0_R",
+    "parent": "finger_pinky_meta_R"
+  },
+  {
+    "name": "finger_pinky_1_R",
+    "parent": "finger_pinky_0_R"
+  },
+  {
+    "name": "finger_pinky_2_R",
+    "parent": "finger_pinky_1_R"
+  },
+  {
+    "name": "finger_index_meta_R",
+    "parent": "hand_R"
+  },
+  {
+    "name": "finger_index_0_R",
+    "parent": "finger_index_meta_R"
+  },
+  {
+    "name": "finger_index_1_R",
+    "parent": "finger_index_0_R"
+  },
+  {
+    "name": "finger_index_2_R",
+    "parent": "finger_index_1_R"
+  },
+  {
+    "name": "finger_thumb_0_R",
+    "parent": "hand_R"
+  },
+  {
+    "name": "finger_thumb_1_R",
+    "parent": "finger_thumb_0_R"
+  },
+  {
+    "name": "finger_thumb_2_R",
+    "parent": "finger_thumb_1_R"
+  },
+  {
+    "name": "finger_ring_meta_R",
+    "parent": "hand_R"
+  },
+  {
+    "name": "finger_ring_0_R",
+    "parent": "finger_ring_meta_R"
+  },
+  {
+    "name": "finger_ring_1_R",
+    "parent": "finger_ring_0_R"
+  },
+  {
+    "name": "finger_ring_2_R",
+    "parent": "finger_ring_1_R"
+  },
+  {
+    "name": "attachHand_R",
+    "parent": "hand_R"
+  },
+  {
+    "name": "ball_L",
+    "parent": "ankle_L"
+  },
+  {
+    "name": "attachFoot_L",
+    "parent": "ankle_L"
+  },
+  {
+    "name": "ball_R",
+    "parent": "ankle_R"
+  },
+  {
+    "name": "attachFoot_R",
+    "parent": "ankle_R"
+  },
+  {
+    "name": "wpnAimIntent",
+    "parent": "root_motion"
+  },
+  {
+    "name": "attachWorld",
+    "parent": "root_motion"
+  }
+]

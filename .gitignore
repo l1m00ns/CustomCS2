@@ -1,0 +1,37 @@
+# Local scratch / build artifacts
+_work/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# Secrets and local credentials
+.ghtoken
+*.token
+.env
+.env.*
+*.pem
+*.key
+
+# Local working trees (reproducible with tools/gb_download.py)
+AGENTS2.md
+/characters/
+/materials/
+/skins/
+/effects/
+/extras/
+custom_models/*/
+
+# The large drop-in pack is a GitHub release asset, not Git history
+dist/all/csgo/
+dist/*.7z
+dist/*.zip
+
+# Third-party binaries (too large / not needed to use the index)
+tools/source2viewer/
+tools/7zip/
+
+# OS noise
+Thumbs.db
+Desktop.ini
+.DS_Store

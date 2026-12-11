@@ -1,0 +1,564 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	_class = "CNmSkeletonDocument"
+	m_nVersion = 0
+	m_sourceFilename = "phase2/characters/models/shared/animbiped/dmx/mesh/v_animbiped_vskel.dmx"
+	m_rootBoneName = "root_motion"
+	m_flGlobalScale = 1.0
+	m_bIsAttachableProp = false
+	m_secondarySkeletons = 
+	[
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/cz75a.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/glock18.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/usp_silencer.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/ak47.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/m4a1_silencer.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/revolver.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/elite.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/fiveseven.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/hkp2000.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/p250.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/deagle.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/scar20.vnmskel"
+		},
+		{
+			m_attachToBoneID = "wpn"
+			m_skeleton = resource:"animation/skeletons/weapons/xm1014.vnmskel"
+		},
+	]
+	m_highLODBones = [  ]
+	m_boneMaskSetDefinitions = 
+	[
+		{
+			m_ID = "GunEmpty"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/viewmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"wpnEnd",
+					"wpnTip",
+					"wpnHand_L",
+					"wpnHand_R",
+					"finger_middle_2_L",
+					"finger_middle_1_L",
+					"finger_middle_0_L",
+					"finger_pinky_2_L",
+					"finger_pinky_1_L",
+					"finger_pinky_0_L",
+					"finger_index_2_L",
+					"finger_index_1_L",
+					"finger_index_0_L",
+					"finger_thumb_2_L",
+					"finger_thumb_1_L",
+					"finger_ring_2_L",
+					"finger_ring_1_L",
+					"finger_ring_0_L",
+					"finger_middle_meta_L",
+					"finger_pinky_meta_L",
+					"finger_index_meta_L",
+					"finger_thumb_0_L",
+					"finger_ring_meta_L",
+					"attachHand_L",
+					"hand_L",
+					"arm_lower_L",
+					"finger_middle_2_R",
+					"finger_middle_1_R",
+					"finger_middle_0_R",
+					"finger_pinky_2_R",
+					"finger_pinky_1_R",
+					"finger_pinky_0_R",
+					"finger_index_2_R",
+					"finger_index_1_R",
+					"finger_index_0_R",
+					"finger_thumb_2_R",
+					"finger_thumb_1_R",
+					"finger_ring_2_R",
+					"finger_ring_1_R",
+					"finger_ring_0_R",
+					"finger_middle_meta_R",
+					"finger_pinky_meta_R",
+					"finger_index_meta_R",
+					"finger_thumb_0_R",
+					"finger_ring_meta_R",
+					"attachHand_R",
+					"root_motion",
+					"wpn",
+					"arm_upper_L",
+					"arm_upper_R",
+					"arm_lower_R",
+					"hand_R",
+				]
+				m_weights = 
+				[
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+					0.0, 0.0, 0.0, 0.0,
+				]
+			}
+			m_secondaryWeightLists = 
+			[
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/usp_silencer.vnmskel"
+					m_boneIDs = 
+					[
+						"slide",
+						"hammer",
+					]
+					m_weights = [ 1.0, 1.0 ]
+				},
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/cz75a.vnmskel"
+					m_boneIDs = 
+					[
+						"slide",
+						"hammer",
+					]
+					m_weights = [ 1.0, 1.0 ]
+				},
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/fiveseven.vnmskel"
+					m_boneIDs = 
+					[
+						"slide",
+					]
+					m_weights = [ 1.0 ]
+				},
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/glock18.vnmskel"
+					m_boneIDs = 
+					[
+						"slide",
+					]
+					m_weights = [ 1.0 ]
+				},
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/hkp2000.vnmskel"
+					m_boneIDs = 
+					[
+						"slide",
+						"hammer",
+					]
+					m_weights = [ 1.0, 1.0 ]
+				},
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/p250.vnmskel"
+					m_boneIDs = 
+					[
+						"hammer",
+						"slide",
+					]
+					m_weights = [ 1.0, 1.0 ]
+				},
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/deagle.vnmskel"
+					m_boneIDs = 
+					[
+						"hammer",
+						"slide",
+					]
+					m_weights = [ 1.0, 1.0 ]
+				},
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/elite.vnmskel"
+					m_boneIDs = 
+					[
+						"slide_l",
+					]
+					m_weights = [ 1.0 ]
+				},
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/scar20.vnmskel"
+					m_boneIDs = 
+					[
+						"bolt",
+					]
+					m_weights = [ 1.0 ]
+				},
+			]
+		},
+		{
+			m_ID = "silencer"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/viewmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"wpnEnd",
+					"wpnTip",
+					"wpnHand_L",
+					"wpnHand_R",
+					"finger_middle_2_L",
+					"finger_middle_1_L",
+					"finger_middle_0_L",
+					"finger_pinky_2_L",
+					"finger_pinky_1_L",
+					"finger_pinky_0_L",
+					"finger_index_2_L",
+					"finger_index_1_L",
+					"finger_index_0_L",
+					"finger_thumb_2_L",
+					"finger_thumb_1_L",
+					"finger_ring_2_L",
+					"finger_ring_1_L",
+					"finger_ring_0_L",
+					"finger_middle_meta_L",
+					"finger_pinky_meta_L",
+					"finger_index_meta_L",
+					"finger_thumb_0_L",
+					"finger_ring_meta_L",
+					"attachHand_L",
+					"hand_L",
+					"arm_lower_L",
+					"finger_middle_2_R",
+					"finger_middle_1_R",
+					"finger_middle_0_R",
+					"finger_pinky_2_R",
+					"finger_pinky_1_R",
+					"finger_pinky_0_R",
+					"finger_index_2_R",
+					"finger_index_1_R",
+					"finger_index_0_R",
+					"finger_thumb_2_R",
+					"finger_thumb_1_R",
+					"finger_ring_2_R",
+					"finger_ring_1_R",
+					"finger_ring_0_R",
+					"finger_middle_meta_R",
+					"finger_pinky_meta_R",
+					"finger_index_meta_R",
+					"finger_thumb_0_R",
+					"finger_ring_meta_R",
+					"attachHand_R",
+					"root_motion",
+					"wpn",
+					"arm_upper_L",
+					"arm_upper_R",
+					"arm_lower_R",
+					"hand_R",
+				]
+				m_weights = 
+				[
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+				]
+			}
+			m_secondaryWeightLists = 
+			[
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/usp_silencer.vnmskel"
+					m_boneIDs = 
+					[
+						"silencer",
+						"clip",
+						"hammer",
+						"trigger",
+						"muzzle2",
+						"muzzle",
+						"slide",
+						"econ",
+						"weapon",
+					]
+					m_weights = 
+					[
+						0.0, 1.0, 1.0, 1.0,
+						1.0, 1.0, 1.0, 1.0,
+						1.0,
+					]
+				},
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/m4a1_silencer.vnmskel"
+					m_boneIDs = 
+					[
+						"bolt",
+						"trigger",
+						"silencer",
+						"clip",
+						"muzzle2",
+						"muzzle",
+						"econ",
+						"weapon",
+					]
+					m_weights = 
+					[
+						1.0, 1.0, 0.0, 1.0,
+						1.0, 1.0, 1.0, 1.0,
+					]
+				},
+			]
+		},
+		{
+			m_ID = "CZ75_Front_mag"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/viewmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"wpnEnd",
+					"wpnTip",
+					"wpnHand_L",
+					"wpnHand_R",
+					"finger_middle_2_L",
+					"finger_middle_1_L",
+					"finger_middle_0_L",
+					"finger_pinky_2_L",
+					"finger_pinky_1_L",
+					"finger_pinky_0_L",
+					"finger_index_2_L",
+					"finger_index_1_L",
+					"finger_index_0_L",
+					"finger_thumb_2_L",
+					"finger_thumb_1_L",
+					"finger_ring_2_L",
+					"finger_ring_1_L",
+					"finger_ring_0_L",
+					"finger_middle_meta_L",
+					"finger_pinky_meta_L",
+					"finger_index_meta_L",
+					"finger_thumb_0_L",
+					"finger_ring_meta_L",
+					"attachHand_L",
+					"hand_L",
+					"arm_lower_L",
+					"finger_middle_2_R",
+					"finger_middle_1_R",
+					"finger_middle_0_R",
+					"finger_pinky_2_R",
+					"finger_pinky_1_R",
+					"finger_pinky_0_R",
+					"finger_index_2_R",
+					"finger_index_1_R",
+					"finger_index_0_R",
+					"finger_thumb_2_R",
+					"finger_thumb_1_R",
+					"finger_ring_2_R",
+					"finger_ring_1_R",
+					"finger_ring_0_R",
+					"finger_middle_meta_R",
+					"finger_pinky_meta_R",
+					"finger_index_meta_R",
+					"finger_thumb_0_R",
+					"finger_ring_meta_R",
+					"attachHand_R",
+					"root_motion",
+					"wpn",
+					"arm_upper_L",
+					"arm_upper_R",
+					"arm_lower_R",
+					"hand_R",
+				]
+				m_weights = 
+				[
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+				]
+			}
+			m_secondaryWeightLists = 
+			[
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/cz75a.vnmskel"
+					m_boneIDs = 
+					[
+						"slide",
+						"muzzle",
+						"hammer",
+						"magazine2",
+						"magazine",
+						"trigger",
+						"econ",
+						"weapon",
+					]
+					m_weights = 
+					[
+						1.0, 1.0, 1.0, 0.0,
+						1.0, 1.0, 1.0, 1.0,
+					]
+				},
+			]
+		},
+		{
+			m_ID = "Revolver_cylinder"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/viewmodel.vnmskel"
+				m_boneIDs = [  ]
+				m_weights = [  ]
+			}
+			m_secondaryWeightLists = 
+			[
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/revolver.vnmskel"
+					m_boneIDs = 
+					[
+						"cylinder",
+					]
+					m_weights = [ 1.0 ]
+				},
+			]
+		},
+		{
+			m_ID = "Elite_Right"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/viewmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"wpnHand_R",
+					"arm_lower_R",
+					"hand_R",
+					"finger_middle_meta_R",
+					"finger_middle_0_R",
+					"finger_middle_1_R",
+					"finger_middle_2_R",
+					"finger_pinky_meta_R",
+					"finger_pinky_0_R",
+					"finger_pinky_1_R",
+					"finger_pinky_2_R",
+					"finger_index_meta_R",
+					"finger_index_0_R",
+					"finger_index_1_R",
+					"finger_index_2_R",
+					"finger_thumb_0_R",
+					"finger_thumb_1_R",
+					"finger_thumb_2_R",
+					"finger_ring_meta_R",
+					"finger_ring_0_R",
+					"finger_ring_1_R",
+					"finger_ring_2_R",
+					"attachHand_R",
+					"armUpperStraighten_0_R",
+					"arm_upper_R",
+					"armUpperShoulder_R",
+					"wpn",
+					"wpnEnd",
+					"wpnTip",
+					"wpnHand_L",
+				]
+				m_weights = 
+				[
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 1.0, 1.0,
+					1.0, 1.0, 0.5, 0.0,
+					0.0, 0.0,
+				]
+			}
+			m_secondaryWeightLists = 
+			[
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/elite.vnmskel"
+					m_boneIDs = 
+					[
+						"weapon_hand_r",
+						"weapon_r",
+						"muzzle_r",
+						"trigger_r",
+						"magazine_r",
+						"hammer_r",
+						"slide_r",
+						"econ",
+					]
+					m_weights = 
+					[
+						1.0, 1.0, 1.0, 1.0,
+						1.0, 1.0, 1.0, 1.0,
+					]
+				},
+			]
+		},
+		{
+			m_ID = "GunEmptyEliteXtra"
+			m_primaryWeightList = 
+			{
+				m_skeletonName = resource_name:"animation/skeletons/characters/viewmodel.vnmskel"
+				m_boneIDs = 
+				[
+					"root_motion",
+				]
+				m_weights = [ 0.0 ]
+			}
+			m_secondaryWeightLists = 
+			[
+				{
+					m_skeletonName = resource_name:"animation/skeletons/weapons/elite.vnmskel"
+					m_boneIDs = 
+					[
+						"slide_l",
+						"slide_r",
+					]
+					m_weights = [ 1.0, 1.0 ]
+				},
+			]
+		},
+	]
+}

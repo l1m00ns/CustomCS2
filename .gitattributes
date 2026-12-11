@@ -1,0 +1,15 @@
+* text=auto eol=lf
+
+*.md text eol=lf
+*.json text eol=lf
+*.tsv text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+
+# Source 2 compiled resources are binary, even when they end in a text-looking suffix
+*.vmdl_c binary
+*.vtex_c binary
+*.vmat_c binary
+*.vanmgrph_c binary
+*.vpcf_c binary
+*.mp4 binary

@@ -1,0 +1,20 @@
+[
+  {
+    "rel": "materials/skeleton_body.vmat_c",
+    "mod_id": 474395,
+    "size": 4016,
+    "alternate": "D:/Téléchargements/player/dist/data/collisions/474395/materials/skeleton_body.vmat_c"
+  },
+  {
+    "rel": "materials/skeleton_body_vmat_g_tambientocclusion_9782fd5c.vtex_c",
+    "mod_id": 474395,
+    "size": 1976,
+    "alternate": "D:/Téléchargements/player/dist/data/collisions/474395/materials/skeleton_body_vmat_g_tambientocclusion_9782fd5c.vtex_c"
+  },
+  {
+    "rel": "characters/models/toppi/gfl2/gfl2_makiatto_dress.vmdl_c",
+    "mod_id": 578068,
+    "size": 2310882,
+    "alternate": "D:/Téléchargements/player/dist/data/collisions/578068/characters/models/toppi/gfl2/gfl2_makiatto_dress.vmdl_c"
+  }
+]

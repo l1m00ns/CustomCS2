@@ -1,0 +1,156 @@
+{
+  "models": 351,
+  "types": {
+    "body": 198,
+    "arms": 145,
+    "accessory": 1,
+    "shared": 6,
+    "prop": 1
+  },
+  "missing_models": [],
+  "missing_mirrors": [],
+  "no_mesh": [],
+  "needs_review": [],
+  "missing_materials": [
+    {
+      "model": "Downloadserver/game/csgo/models/kuristaja/player/banana_joe/banana_joe.vmdl_c",
+      "material": "materials/models/weapons/w_models/w_eq_defuser/w_eq_defuser.vmat"
+    },
+    {
+      "model": "Downloadserver/game/csgo/models/kuristaja/player/batman/batman.vmdl_c",
+      "material": "materials/models/weapons/w_models/w_eq_defuser/w_eq_defuser.vmat"
+    },
+    {
+      "model": "Downloadserver/game/csgo/models/kuristaja/player/duke_nukem/duke.vmdl_c",
+      "material": "materials/models/weapons/w_models/w_eq_defuser/w_eq_defuser.vmat"
+    },
+    {
+      "model": "Downloadserver/game/csgo/models/kuristaja/player/nanosuit/nanosuit.vmdl_c",
+      "material": "materials/models/weapons/w_models/w_eq_defuser/w_eq_defuser.vmat"
+    },
+    {
+      "model": "Downloadserver/game/csgo/models/kuristaja/player/trump/trump.vmdl_c",
+      "material": "materials/models/weapons/w_models/w_eq_defuser/w_eq_defuser.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/ctm_gign/ctm_gign_v2.vmdl_c",
+      "material": "characters/models/ctm_fbi/materials/ctm_fbi_v2_head_variantb.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/ctm_gign/ctm_gign_v2.vmdl_c",
+      "material": "characters/models/ctm_swat/materials/ctm_swat_leader_pant.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/ctm_gign/ctm_gign_v2.vmdl_c",
+      "material": "characters/models/ctm_swat/materials/ctm_swat_medic_headgear.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/tm_anarchist/tm_anarchist_v2.vmdl_c",
+      "material": "characters/models/shared/arms/glove_fullfinger/materials/glove_fullfinger.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/tm_anarchist/tm_anarchist_v2.vmdl_c",
+      "material": "characters/models/tm_balkan/materials/tm_balkan_v2_lower_body_variantl.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/tm_anarchist/tm_anarchist_v2.vmdl_c",
+      "material": "characters/models/tm_leet/materials/tm_leet_v2_lower_body_variantd.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/tm_anarchist/tm_anarchist_v2.vmdl_c",
+      "material": "characters/models/tm_professional/materials/tm_professional_head_varj.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/ctm_idf/ctm_idf_v2.vmdl_c",
+      "material": "characters/models/ctm_sas/materials/ctm_sas_bodylegs_variantg.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/ctm_idf/ctm_idf_v2.vmdl_c",
+      "material": "characters/models/ctm_st6/materials/ctm_st6_breecher_head.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/ctm_idf/ctm_idf_v2.vmdl_c",
+      "material": "characters/models/ctm_st6/materials/ctm_st6_head_ski_mask.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/ctm_idf/ctm_idf_v2.vmdl_c",
+      "material": "characters/models/ctm_st6/materials/ctm_st6_night_vision_helmet_shemagh.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/ctm_idf/ctm_idf_v2.vmdl_c",
+      "material": "characters/models/ctm_swat/materials/ctm_swat_gasmask_pant.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/ctm_idf/ctm_idf_v2.vmdl_c",
+      "material": "characters/models/shared/arms/glove_hardknuckle/materials/glove_hardknuckle.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/tm_separatist/tm_separatist_v2.vmdl_c",
+      "material": "characters/models/shared/arms/glove_fullfinger/materials/glove_fullfinger.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/tm_separatist/tm_separatist_v2.vmdl_c",
+      "material": "characters/models/tm_balkan/materials/tm_balkan_v2_lower_body_variantc.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/tm_separatist/tm_separatist_v2.vmdl_c",
+      "material": "characters/models/tm_balkan/materials/tm_balkan_v2_lower_body_variantd.vmat"
+    },
+    {
+      "model": "characters/models/zaihny/tm_separatist/tm_separatist_v2.vmdl_c",
+      "material": "characters/models/tm_professional/materials/tm_professional_head_varf.vmat"
+    },
+    {
+      "model": "characters/models/night_fighter/bdsm_claire/bdsm_clare.vmdl_c",
+      "material": "materials/models/weapons/w_models/w_eq_defuser/w_eq_defuser.vmat"
+    },
+    {
+      "model": "characters/models/night_fighter/bdsm_claire/bdsm_clare_fix.vmdl_c",
+      "material": "materials/models/weapons/w_models/w_eq_defuser/w_eq_defuser.vmat"
+    },
+    {
+      "model": "characters/models/stepanof/stalker_shrek/shrek.vmdl_c",
+      "material": "materials/models/weapons/w_models/w_eq_defuser/w_eq_defuser.vmat"
+    },
+    {
+      "model": "characters/models/twyxe/prisonpack/t_arctic/t_arctic_orange.vmdl_c",
+      "material": "materials/models/weapons/v_models/arms/t_base_fingerless_glove.vmat"
+    },
+    {
+      "model": "characters/models/twyxe/prisonpack/t_dekalb/t_dekalb.vmdl_c",
+      "material": "materials/models/weapons/v_models/arms/t_base_fingerless_glove.vmat"
+    },
+    {
+      "model": "characters/models/twyxe/prisonpack/t_guerilla/t_guerilla.vmdl_c",
+      "material": "materials/models/weapons/v_models/arms/t_base_fingerless_glove.vmat"
+    },
+    {
+      "model": "characters/models/twyxe/prisonpack/t_leet/t_leet.vmdl_c",
+      "material": "materials/models/weapons/v_models/arms/t_base_fingerless_glove.vmat"
+    },
+    {
+      "model": "characters/models/twyxe/prisonpack/t_leet105/t_leet105.vmdl_c",
+      "material": "materials/models/weapons/v_models/arms/t_base_fingerless_glove.vmat"
+    },
+    {
+      "model": "characters/models/twyxe/prisonpack/t_leet_federal_prisoner/t_federal_prisoner.vmdl_c",
+      "material": "materials/models/weapons/v_models/arms/t_base_fingerless_glove.vmat"
+    },
+    {
+      "model": "characters/models/twyxe/prisonpack/t_leet_orange/t_leet_orange.vmdl_c",
+      "material": "materials/models/weapons/v_models/arms/t_base_fingerless_glove.vmat"
+    },
+    {
+      "model": "characters/models/twyxe/prisonpack/t_leet_projective/t_leet_projective_custody_prisoner.vmdl_c",
+      "material": "materials/models/weapons/v_models/arms/t_base_fingerless_glove.vmat"
+    },
+    {
+      "model": "characters/models/twyxe/prisonpack/t_phoenix_orange/t_phoenix_orange.vmdl_c",
+      "material": "materials/models/weapons/v_models/arms/t_base_fingerless_glove.vmat"
+    },
+    {
+      "model": "characters/models/kolka/2025/mirana/mirana.vmdl_c",
+      "material": "materials/dev/primary_black_translucent.vmat"
+    }
+  ]
+}
