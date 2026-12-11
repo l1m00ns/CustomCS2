@@ -19,9 +19,9 @@ Le pack binaire complet est dans la **release GitHub** :
 
 **[CustomCS2 v1.0.0 — CustomCS2-v1.0.0.7z](https://github.com/l1m00ns/CustomCS2/releases/latest)**
 
-- Archive : `CustomCS2-v1.0.0.7z` (~1,5 Go)
+- Archive : `CustomCS2-v1.0.0.7z` (696 MiB ; 1,50 Go décompressé)
 - Contenu : `dist/all/csgo/` (arbre drop-in), `HowToUse.md`, `MODEL_INDEX.json`, les rapports et les arbres de secours des deux mods en collision.
-- SHA-256 : voir les notes de release.
+- SHA-256 : `a5adda7218f275951f9de6c894bb0fc4a4f435014218db7e1dfc7e636107c090`
 
 Le dépôt Git ne contient pas les 1,5 Go de binaires : GitHub limite chaque fichier Git à 100 Mo et déconseille les dépôts de plusieurs Go. Le code, les index, les rapports, les rigs et le catalogue restent versionnés ici ; le pack lourd est un asset de release.
 
