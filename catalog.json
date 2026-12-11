@@ -245,7 +245,7 @@
   },
   "catalog_schema_version": "1.0.0",
   "description": "Catalogue exhaustif du pack CustomCS2 : mods GameBanana, modèles sources, index internal, arbre de release, chemins et hashes.",
-  "generated_at_utc": "2026-12-11T20:06:39Z",
+  "generated_at_utc": "2026-12-11T20:20:27Z",
   "generated_by": "tools/build_catalog.py",
   "internal_models": [
     {
@@ -35341,14 +35341,6 @@
       "size_bytes": 197362
     },
     {
-      "extension": ".ini",
-      "file_name": "desktop.ini",
-      "kind": "config",
-      "path": "characters/models/toppi/gfl2/gfl2_makiatto_dress/desktop.ini",
-      "sha256": "344134e405ac5186f0f692564701f935c464050065550bac05d3fb8992ae918b",
-      "size_bytes": 246
-    },
-    {
       "extension": ".vtex_c",
       "file_name": "face_vmorf.vtex_c",
       "kind": "compiled_texture",
@@ -62385,14 +62377,13 @@
       "shared": 6
     },
     "mods": 137,
-    "release_files": 3132,
+    "release_files": 3131,
     "release_kinds": {
       "compiled_animgraph": 4,
       "compiled_material": 639,
       "compiled_model": 376,
       "compiled_particle": 1,
       "compiled_texture": 2094,
-      "config": 1,
       "image": 14,
       "text": 2,
       "video": 1
